@@ -4,22 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "98949cde081acb8e",
+        "id": "dc8dbf95e0fa6440",
         "type": "tabs",
         "children": [
           {
-            "id": "26217a74ebed1ca5",
+            "id": "b9d6ad17ddf13fc5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
+                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_11_29"
+              "title": "2026_11_30"
             }
           }
         ]
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Forward Testing Effect",
+                "query": "prompt",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -118,8 +118,8 @@
             "state": {
               "type": "similar-notes-sidebar",
               "state": {},
-              "icon": "telescope",
-              "title": "Similar Notes"
+              "icon": "lucide-ghost",
+              "title": "similar-notes-sidebar"
             }
           },
           {
@@ -213,13 +213,14 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md"
+                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
-        ]
+        ],
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -236,37 +237,39 @@
       "similar-notes:Open Similar Notes": false
     }
   },
-  "active": "26217a74ebed1ca5",
+  "active": "b9d6ad17ddf13fc5",
   "lastOpenFiles": [
-    "Evergreen-Notes/Permanent-Notes/99-percent-of-effort-is-wasted.md",
-    "Evergreen-Notes/Permanent-Notes/learning-is-the-single-best-investment-that-you-can-make-for-your-time.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
-    "Daily-Bullet-Journal/journals/2025/02-February/2025_02_28.md",
-    "Homepage.md",
-    "Slash/beliefs.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_04.md",
-    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_17.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_03.md",
+    "Today-I-Learned/posts/padding-is-inside-the-box-margin-is-outside-it.md",
     "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Drafts/明天.md",
-    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_29.md",
-    "Evergreen-Notes/Permanent-Notes/the-growth-mindset.md",
-    "Daily-Bullet-Journal/journals/2024/11-November/2024_11_29.md",
-    "Microblog/posts/2024-11-29.md",
-    "Brainfoodie/posts/career-building.md",
-    "Evergreen-Notes/Permanent-Notes/Career Advice.md",
-    "Daily-Bullet-Journal/journals/2023/11-November/2023_11_29.md",
-    "Daily-Bullet-Journal/journals/2023/11-November/2023_11_27.md",
-    "Daily-Bullet-Journal/journals/2023/11-November/2023_11_28.md",
-    "Brainfoodie/posts/collection-kobe-bryant.md",
-    "Daily-Bullet-Journal/journals/2022/11-November/2022_11_29.md",
-    "Daily-Bullet-Journal/journals/2022/09-September/2022_09_22.md",
-    "Daily-Bullet-Journal/journals/2022/09-September/2022_09_14.md",
-    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_22.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
+    "Homepage.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_19.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_27.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_25.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_24.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_23.md",
+    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_30.md",
+    "Slash/values.md",
+    "Slash/beliefs.md",
+    "Daily-Bullet-Journal/journals/2024/11-November/2024_11_30.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_18.md",
+    "Daily-Bullet-Journal/journals/2022/11-November/2022_11_30.md",
+    "Daily-Bullet-Journal/journals/2023/11-November/2023_11_30.md",
+    "Slash/uses.md",
+    "temp.md",
+    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
+    "Blog/posts/20260826.md",
+    "Blog/posts/20260116.md",
+    "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
+    "Weekly-Mindware-Update/issues/2024/2024w31.md",
+    "Brainfoodie/posts/the-worth-of-a-stone.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/Pasted image 20261129204740.png",
+    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/Pasted image 20261129204735.png",
     "Daily-Bullet-Journal/journals/2022/11-November/_attachments/Pasted image 20261129115702.png",
     "Daily-Bullet-Journal/journals/2022/11-November/_attachments/Pasted image 20261129115659.png",
     "Daily-Bullet-Journal/journals/2022/11-November/_attachments",
-    "Daily-Bullet-Journal/journals/2021/11-November/2021_11_29.md",
     "Brainfoodie/posts/_attachments/972e987d2fb53d9f5712a131f948afaa.jpeg",
     "Brainfoodie/posts/_attachments",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/972e987d2fb53d9f5712a131f948afaa.jpeg",
@@ -274,9 +277,7 @@
     "Blog/posts/_attachments/Pasted image 20261125171429.png",
     "Blog/posts/_attachments/Pasted image 20261125170142.png",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/eaa15011bbaf0783a36c50cfca67da22.png",
-    "Blog/posts/_attachments/Pasted image 20261125081229.png",
     "Blog/posts/_attachments",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/a22c20ca17280f1c17595996e293764f.jpeg",
     "Bookmarks/youtube-videos.json",
     "Bookmarks/essays.json",
     "Bookmarks/movies-and-tv.json",
