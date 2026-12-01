@@ -442,6 +442,48 @@
       "command_palette_availability": "enabled",
       "preactions": [],
       "variable_default_values": {}
+    },
+    {
+      "id": "c1l4trub9x",
+      "platform_specific_commands": {
+        "default": "printf '<ruby>%s<rt>%s</rt></ruby>' \"{{!_ruby_base}}\" \"{{!_ruby_annotation}}\""
+      },
+      "shells": {},
+      "alias": "Insert Ruby",
+      "icon": null,
+      "confirm_execution": false,
+      "ignore_error_codes": [],
+      "input_contents": {
+        "stdin": null
+      },
+      "output_handlers": {
+        "stdout": {
+          "handler": "current-file-caret",
+          "convert_ansi_code": true
+        },
+        "stderr": {
+          "handler": "notification",
+          "convert_ansi_code": true
+        }
+      },
+      "output_wrappers": {
+        "stdout": null,
+        "stderr": null
+      },
+      "output_channel_order": "stdout-first",
+      "output_handling_mode": "buffered",
+      "execution_notification_mode": null,
+      "events": {},
+      "debounce": null,
+      "command_palette_availability": "enabled",
+      "preactions": [
+        {
+          "type": "prompt",
+          "enabled": true,
+          "prompt_id": "c1l4tpru9x"
+        }
+      ],
+      "variable_default_values": {}
     }
   ],
   "prompts": [
@@ -576,6 +618,31 @@
         }
       ],
       "execute_button_text": "✅"
+    },
+    {
+      "id": "c1l4tpru9x",
+      "title": "Insert Ruby",
+      "description": "",
+      "preview_shell_command": false,
+      "fields": [
+        {
+          "type": "single-line-text",
+          "label": "Base",
+          "description": "",
+          "default_value": "",
+          "target_variable_id": "c1l4tbse9x",
+          "required": true
+        },
+        {
+          "type": "single-line-text",
+          "label": "Annotation",
+          "description": "",
+          "default_value": "",
+          "target_variable_id": "c1l4truv9x",
+          "required": true
+        }
+      ],
+      "execute_button_text": "✅"
     }
   ],
   "builtin_variables": {
@@ -614,6 +681,18 @@
     {
       "id": "c1l4tlay9x",
       "name": "callout_layout",
+      "description": "",
+      "default_value": null
+    },
+    {
+      "id": "c1l4truv9x",
+      "name": "ruby_annotation",
+      "description": "",
+      "default_value": null
+    },
+    {
+      "id": "c1l4tbse9x",
+      "name": "ruby_base",
       "description": "",
       "default_value": null
     }
