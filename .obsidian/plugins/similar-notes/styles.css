@@ -12,6 +12,16 @@
     margin-bottom: 12px;
 }
 
+/* Sidebar toolbar: Obsidian's nav-buttons-container lays out the buttons;
+   on phones and tablets each button gets at least a 44px tap target. */
+body.is-mobile .similar-notes-sidebar-toolbar .nav-action-button {
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .similar-notes-pane .tree-item-self {
     font-size: max(var(--font-ui-small), var(--font-smaller));
     align-items: center;
@@ -43,6 +53,11 @@
 /* Empty state message */
 .similar-notes-pane .search-empty-state {
     font-size: max(var(--font-ui-small), var(--font-smaller));
+}
+
+/* Only a real failure that won't clear by itself (embedding-failed) is red */
+.similar-notes-pane .search-empty-state.is-error {
+    color: var(--text-error);
 }
 
 /* Note title/path display with truncation */
@@ -185,6 +200,11 @@
 }
 
 /* Excluded files list styles */
+
+.similar-notes-excluded-total {
+    font-size: var(--font-ui-smaller);
+    color: var(--text-muted);
+}
 
 .similar-notes-excluded-files-list {
     height: 120px;
@@ -447,6 +467,36 @@ select option:disabled {
     white-space: nowrap;
 }
 
+.similar-notes-result-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.similar-notes-add-link {
+    margin-right: var(--size-4-2);
+    padding: 2px 6px;
+    height: auto;
+    font-size: var(--font-ui-smaller);
+}
+
+/* With the Link button turned on, every mobile result row is at least 44px
+   tall (the touch minimum) and the button is exactly that tall, so rows with
+   and without the button share one height and the button's tap area stays
+   inside its own row. Rows keep Obsidian's height when the setting is off. */
+.is-mobile .similar-notes-pane.has-link-button .search-result-file-title {
+    min-height: 44px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.is-mobile .similar-notes-add-link {
+    min-width: 44px;
+    min-height: 44px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
 /* Mobile-only caution shown in the Built-in model settings: on-device models can
    exhaust a phone's memory and crash Obsidian. Accent it so it reads as a warning,
    not a neutral settings row. */
@@ -466,3 +516,9 @@ select option:disabled {
 .hover-popover.similar-notes-suggest-popover {
     z-index: var(--layer-menu);
 }
+
+/* Narrow number inputs in settings (widths that were inline styles before). */
+.setting-item-control input.similar-notes-input-w60 { width: 60px; }
+.setting-item-control input.similar-notes-input-w70 { width: 70px; }
+.setting-item-control input.similar-notes-input-w80 { width: 80px; }
+.setting-item-control input.similar-notes-input-w100 { width: 100px; }

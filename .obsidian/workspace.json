@@ -4,25 +4,101 @@
     "type": "split",
     "children": [
       {
-        "id": "2c064b604752c055",
+        "id": "a238d8cb2d7a7c84",
         "type": "tabs",
         "children": [
           {
-            "id": "339a601587cb31f6",
+            "id": "64464691b86c96f0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homepage.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Homepage"
+              "title": "2026_12_01"
+            }
+          },
+          {
+            "id": "fb23e22c7132c9f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_02.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "2026_12_02"
+            }
+          },
+          {
+            "id": "076597ccdad6d493",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "2026_11_29"
+            }
+          },
+          {
+            "id": "9b8404fd88ea00be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evergreen-Notes/Permanent-Notes/assets-vs-liabilities.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "assets-vs-liabilities"
+            }
+          },
+          {
+            "id": "95dce0feb4d1a70e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evergreen-Notes/Permanent-Notes/plant-based-diet.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "plant-based-diet"
+            }
+          },
+          {
+            "id": "f29110d82e98deda",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Weekly-Mindware-Update/issues/2026/2026w5.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "2026w5"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -56,12 +132,12 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "品味",
+                "query": "\"typing\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabeticalReverse"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -110,16 +186,6 @@
               },
               "icon": "lucide-archive",
               "title": "All properties"
-            }
-          },
-          {
-            "id": "b406ad5249be68e7",
-            "type": "leaf",
-            "state": {
-              "type": "similar-notes-sidebar",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "similar-notes-sidebar"
             }
           },
           {
@@ -220,7 +286,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -237,36 +303,36 @@
       "similar-notes:Open Similar Notes": false
     }
   },
-  "active": "339a601587cb31f6",
+  "active": "fb23e22c7132c9f9",
   "lastOpenFiles": [
     "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
-    "Homepage.md",
-    "Evergreen-Notes/Permanent-Notes/judgment-is-the-most-important-skill-in-an-age-of-infinite-leverage.md",
     "Slash/about.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_02.md",
+    "Evergreen-Notes/Permanent-Notes/plant-based-diet.md",
+    "Evergreen-Notes/Permanent-Notes/assets-vs-liabilities.md",
+    "Evergreen-Notes/Permanent-Notes/money.md",
+    "math-syntax-probe.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
+    "Today-I-Learned/posts/a-steer-replaces-the-plan-it-does-not-queue-behind-it.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_02.md",
+    "Evergreen-Notes/Permanent-Notes/be-grateful.md",
+    "Evergreen-Notes/Permanent-Notes/when-in-doubt-zoom-out.md",
+    "Evergreen-Notes/Permanent-Notes/why-we-exist.md",
+    "Homepage.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_02.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_01.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_02.md",
+    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_25.md",
+    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_24.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_02.md",
+    "temp.md",
+    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
+    "Evergreen-Notes/Permanent-Notes/judgment-is-the-most-important-skill-in-an-age-of-infinite-leverage.md",
     "Microblog/posts/2026-12-01.md",
     "Microblog/posts/2026-11-19.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
-    "Slash/beliefs.md",
-    "Blog/posts/20261021.md",
-    "Brainfoodie/posts/when-we-can-do-anything.md",
-    "Microblog/posts/2026-11-29.md",
-    "Slash/values.md",
-    "Evergreen-Notes/Permanent-Notes/not-caring-lets-us-perform-better.md",
-    "Daily-Bullet-Journal/journals/2026/07-July/2026_07_29.md",
-    "Slash/mantras.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/Pasted image 20261201162458.png",
-    "Today-I-Learned/posts/let-the-browser-space-your-chinese.md",
-    "_ruby-test.md",
-    "_insert-ruby-scratch.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_13.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/786a7385ace70b24625daf224653bf4e.png",
     "Scripts/insert-ruby.sh",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_01.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_11.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_01.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_01.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_01.md",
-    "Daily-Bullet-Journal/journals/2022/11-November/2022_11_30.md",
     "Daily-Bullet-Journal/journals/2021/12-December",
     "Daily-Bullet-Journal/journals/2018/12-December",
     "Daily-Bullet-Journal/journals/2026/12-December",
