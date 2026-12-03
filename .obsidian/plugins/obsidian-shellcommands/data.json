@@ -26,7 +26,7 @@
     {
       "id": "v2y8tgc89w",
       "platform_specific_commands": {
-        "default": "pos={{caret_position}}; \n\nif [ -n $pos ]; then\n  code --goto {{file_path:absolute}}:$pos\nelse\n  code {{file_path:absolute}}\nfi"
+        "default": "IFS= read -r p\nIFS= read -r pos\ncode --goto \"$p:$pos\""
       },
       "shells": {},
       "alias": "Open in VS Code",
@@ -34,7 +34,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{file_path:absolute}}\n{{caret_position}}"
       },
       "output_handlers": {
         "stdout": {
@@ -62,7 +62,7 @@
     {
       "id": "a4mqepg0uf",
       "platform_specific_commands": {
-        "default": "query=$(printf \"%s\" {{selection}} | tr -s '[:space:]' '+' | sed 's/&/%26/g')\n\nif [ {{_link_type}} = \"Search\" ]; then\n  printf \"[%s](https://www.google.com/search?q=%s)\" {{selection}} \"$query\"\nelif [ {{_link_type}} = \"Maps\" ]; then\n  printf \"[%s](https://www.google.com/maps?q=%s)\" {{selection}} \"$query\"\nelse\n  printf \"%s\" \"$sel\"\nfi"
+        "default": "sel=$(cat)\nquery=$(printf '%s' \"$sel\" | /usr/bin/python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.stdin.read()))')\n\nif [ \"{{_link_type}}\" = \"Search\" ]; then\n  printf \"[%s](https://www.google.com/search?q=%s)\" \"$sel\" \"$query\"\nelse\n  printf \"[%s](https://www.google.com/maps?q=%s)\" \"$sel\" \"$query\"\nfi"
       },
       "shells": {},
       "alias": "GLink",
@@ -70,7 +70,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{selection}}"
       },
       "output_handlers": {
         "stdout": {
@@ -104,7 +104,7 @@
     {
       "id": "sj0z4dp9d9",
       "platform_specific_commands": {
-        "default": "file_path={{file_path:relative}}\n\ncleaned_path=\"${file_path//\\\\//}\"\n\nfirst_part=\"${cleaned_path%%/*}\"\n\nif [ \"$first_part\" = \"Homepage.md\" ]; then\n  first_part=\"Second-Brain\"\nelif [ \"$first_part\" = \"Shortcutomation\" ]; then\n  first_part=\"Shortcutomation-Blog\"\nfi\n\nrest=\"${cleaned_path#*/}\"\n\nopen \"https://github.com/huaminghuangtw/$first_part/blob/main/$rest\""
+        "default": "IFS= read -r p\n\ncase \"$p\" in\n  Homepage.md) repo=\"Second-Brain\" ;;\n  Shortcutomation/*) repo=\"Shortcutomation-Blog\" ;;\n  */*) repo=\"${p%%/*}\" ;;\n  *) repo=\"$p\" ;;\nesac\n\nrest=\"${p#*/}\"\nrest_encoded=$(printf '%s' \"$rest\" | /usr/bin/python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.stdin.read(), safe=\"/\"))')\n\nopen \"https://github.com/huaminghuangtw/$repo/blob/main/$rest_encoded\""
       },
       "shells": {},
       "alias": "Open on GitHub",
@@ -112,7 +112,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{file_path:relative}}"
       },
       "output_handlers": {
         "stdout": {
@@ -140,7 +140,7 @@
     {
       "id": "ldhxfcj9cg",
       "platform_specific_commands": {
-        "default": "query=$(printf \"%s\" {{selection}} | tr -s '[:space:]' '+' | sed 's/&/%26/g')\nopen \"https://www.google.com/search?q=$query\""
+        "default": "sel=$(cat)\nquery=$(printf '%s' \"$sel\" | /usr/bin/python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.stdin.read()))')\nopen \"https://www.google.com/search?q=$query\""
       },
       "shells": {},
       "alias": "Search on Google",
@@ -148,7 +148,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{selection}}"
       },
       "output_handlers": {
         "stdout": {
@@ -176,7 +176,7 @@
     {
       "id": "2qu3zkdn75",
       "platform_specific_commands": {
-        "default": "printf %s {{_copy_text}} | pbcopy"
+        "default": "LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8 pbcopy"
       },
       "shells": {},
       "alias": "Copy as",
@@ -184,7 +184,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{_copy_text}}"
       },
       "output_handlers": {
         "stdout": {
@@ -218,7 +218,7 @@
     {
       "id": "0djiknrkgh",
       "platform_specific_commands": {
-        "default": "printf \"%s\" {{selection}} \\\n  | awk '{\n      gsub(/-/, \" \")\n      for (i=1; i<=NF; i++)\n        $i = toupper(substr($i,1,1)) tolower(substr($i,2))\n      printf \"%s\", $0\n    }'"
+        "default": "awk '{\n  gsub(/-/, \" \")\n  for (i=1; i<=NF; i++)\n    $i = toupper(substr($i,1,1)) tolower(substr($i,2))\n  printf \"%s\", $0\n}'"
       },
       "shells": {},
       "alias": "Deslugify",
@@ -226,7 +226,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{selection}}"
       },
       "output_handlers": {
         "stdout": {
@@ -254,7 +254,7 @@
     {
       "id": "iq29kaub5k",
       "platform_specific_commands": {
-        "default": "printf \"%s\" {{selection}} | sed -E 's/^\\[[^]]*\\]\\(([^)]*)\\)$/\\1/'"
+        "default": "sed -E 's/^\\[[^]]*\\]\\(([^)]*)\\)$/\\1/'"
       },
       "shells": {},
       "alias": "Convert Markdown Link to URL",
@@ -262,7 +262,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{selection}}"
       },
       "output_handlers": {
         "stdout": {
@@ -290,7 +290,7 @@
     {
       "id": "r7jn3kw9dx",
       "platform_specific_commands": {
-        "default": "[ \"{{_journal_day}}\" = \"Yesterday\" ] && when=-v-1d || when=-v+0d\n\nrel=\"Daily-Bullet-Journal/journals/$(date $when +%Y/%m-%B)/$(date $when +%Y_%m_%d).md\"\n\nopen \"obsidian://adv-uri?filepath=$rel\""
+        "default": "IFS= read -r when\nrel=\"Daily-Bullet-Journal/journals/$(date \"$when\" +%Y/%m-%B/%Y_%m_%d).md\"\nopen \"obsidian://adv-uri?filepath=$rel\""
       },
       "shells": {},
       "alias": "Open Journal",
@@ -298,7 +298,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{_journal_day}}"
       },
       "output_handlers": {
         "stdout": {
@@ -332,7 +332,7 @@
     {
       "id": "mk7x2pw9qz",
       "platform_specific_commands": {
-        "default": "printf \"%s\" {{selection}} | sed -E 's#</?[Mm][Aa][Rr][Kk][^>]*>##g'"
+        "default": "sed -E 's#</?[Mm][Aa][Rr][Kk][^>]*>##g'"
       },
       "shells": {},
       "alias": "Dehighlight",
@@ -340,7 +340,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{selection}}"
       },
       "output_handlers": {
         "stdout": {
@@ -446,7 +446,7 @@
     {
       "id": "c1l4trub9x",
       "platform_specific_commands": {
-        "default": "printf '<ruby>%s<rt>%s</rt></ruby>' \"{{!_ruby_base}}\" \"{{!_ruby_annotation}}\""
+        "default": "awk 'NR==1{b=$0} NR==2{a=$0} END{printf \"<ruby>%s<rt>%s</rt></ruby>\", b, a}'"
       },
       "shells": {},
       "alias": "Insert Ruby",
@@ -454,7 +454,7 @@
       "confirm_execution": false,
       "ignore_error_codes": [],
       "input_contents": {
-        "stdin": null
+        "stdin": "{{_ruby_base}}\n{{_ruby_annotation}}"
       },
       "output_handlers": {
         "stdout": {
@@ -518,12 +518,18 @@
           "type": "single-choice",
           "label": "Which journal?",
           "description": "",
-          "default_value": "Today",
+          "default_value": "-v+0d",
           "target_variable_id": "k7m2x9q4bt",
           "required": true,
           "choices": [
-            "Today",
-            "Yesterday"
+            [
+              "-v+0d",
+              "Today"
+            ],
+            [
+              "-v-1d",
+              "Yesterday"
+            ]
           ]
         }
       ],
