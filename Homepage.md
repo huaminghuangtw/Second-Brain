@@ -1,6 +1,7 @@
 ---
-modified: 2026-11-14
+modified: 2026-12-03
 ---
+
 <!-- four-quarters-in-a-day -->
 
 ```dataviewjs
@@ -85,10 +86,10 @@ const [flowsText, wordsText] = await Promise.all([
     app.vault.adapter.read(wordsPath)
 ]);
 
-const METRICS = {
-    "Number of Flows": { label: "🍅", path: flowsPath, text: flowsText, data: JSON.parse(flowsText), count: v => Array.isArray(v) ? v.length : 1 },
-    "Number of Words": { label: "✍️", path: wordsPath, text: wordsText, data: JSON.parse(wordsText).history, count: v => v.words }
-};
+const METRICS = [
+    { label: "🍅", path: flowsPath, text: flowsText, data: JSON.parse(flowsText), count: v => Array.isArray(v) ? v.length : 1 },
+    { label: "✍️", path: wordsPath, text: wordsText, data: JSON.parse(wordsText).history, count: v => v.words }
+];
 
 const periods = [
     ["Last Week", today.minus({ weeks: 1 }).startOf("week"), today.minus({ weeks: 1 }).endOf("week")],
@@ -118,7 +119,7 @@ const buildDateLink = ({ label, path, text }) => {
 
 dv.table(
     ["", ...periods.map(([label]) => label)],
-    Object.entries(METRICS).map(([, metric]) => [
+    METRICS.map(metric => [
         buildDateLink(metric),
         ...periods.map(([, start, end]) => getAverage(metric, start, end))
     ])
@@ -130,33 +131,26 @@ dv.table(
 > [!example]- Drafts
 >
 > ```dataviewjs
-> const title = (p) => p.title ?? p.file.name;
+> const { Utils } = await cJS();
+>
 > const rootFolder = (p) => p.file.folder.split("/")[0];
-> const created = (p) => {
->     const date = dv.date(p.created?.toString());
->     return date?.isValid ? date : null;
-> };
-> const isDraft = (p) => rootFolder(p) === "Drafts" || (p.draft === true && Boolean(created(p)));
+> const isDraft = (p) => rootFolder(p) === "Drafts" || (p.draft === true && Boolean(Utils.getPageCreatedAt(dv, p)));
 >
 > const drafts = dv.pages()
 >     .where(isDraft)
->     .sort(p => created(p), "desc")
+>     .sort(p => Utils.getPageCreatedAt(dv, p), "desc")
 >     .groupBy(rootFolder);
 >
 > for (const { key, rows } of drafts.sort(g => g.key)) {
 >     dv.header(4, `❥ ${key}`);
->     dv.list(rows.map(p => dv.fileLink(p.file.path, false, title(p))));
+>     dv.list(rows.map(p => dv.fileLink(p.file.path, false, Utils.getPageTitle(p))));
 > }
 > ```
 
 > [!example]- Published
 >
 > ```dataviewjs
-> const title = (p) => p.title ?? p.file.name;
-> const created = (p) => {
->     const date = dv.date(p.created?.toString());
->     return date?.isValid ? date : null;
-> };
+> const { Utils } = await cJS();
 >
 > const today = dv.date("today");
 > const since = today.minus({ days: 7 });
@@ -169,15 +163,15 @@ dv.table(
 > const published = dv.pages()
 >     .where(p => p.draft !== true)
 >     .where(p => {
->         const date = created(p);
+>         const date = Utils.getPageCreatedAt(dv, p);
 >         return date && date >= since && date <= today;
 >     })
->     .sort(p => created(p), "desc")
->     .groupBy(p => created(p).toISODate());
+>     .sort(p => Utils.getPageCreatedAt(dv, p), "desc")
+>     .groupBy(p => Utils.getPageCreatedAt(dv, p).toISODate());
 >
 > for (const { key, rows } of published.sort(g => g.key, "desc")) {
 >     dv.header(4, `❥ ${daysAgo(dv.date(key))}`);
->     dv.list(rows.map(p => dv.fileLink(p.file.path, false, title(p))));
+>     dv.list(rows.map(p => dv.fileLink(p.file.path, false, Utils.getPageTitle(p))));
 > }
 > ```
 
@@ -193,21 +187,32 @@ dv.table(
 >     );
 > }
 >
-> function findOrphanedImages() {
->     const linkedPaths = getLinkedPaths();
->
+> function findOrphanedImages(linkedPaths) {
 >     return app.vault.getFiles()
 >         .filter(file => file.path.includes("_attachments/") && !linkedPaths.has(file.path))
 >         .map(file => dv.fileLink(file.path));
 > }
 >
-> function findOrphanedNotes() {
->     const linkedPaths = getLinkedPaths();
->
+> function findOrphanedNotes(linkedPaths) {
 >     return app.vault.getMarkdownFiles()
 >         .filter(file => file.path.startsWith("Evergreen-Notes/Permanent-Notes/"))
 >         .filter(file => !linkedPaths.has(file.path))
 >         .map(file => dv.fileLink(file.path));
+> }
+>
+> function resolveLinkPath(targetPath, sourcePath) {
+>     let path = targetPath;
+>     try {
+>         path = decodeURI(targetPath);
+>     } catch {}
+>
+>     const parts = path.startsWith("/") ? [] : sourcePath.split("/").slice(0, -1);
+>     for (const part of path.split("/")) {
+>         if (!part || part === ".") continue;
+>         if (part === "..") parts.pop();
+>         else parts.push(part);
+>     }
+>     return parts.join("/");
 > }
 >
 > function isValidLink(link, sourcePath) {
@@ -216,8 +221,21 @@ dv.table(
 >     // Heading anchors in the same file (e.g. [text](#heading)) are always valid
 >     if (targetPath.startsWith("#")) return true;
 >
->     // Links to a heading in another file (e.g. path/to/file.md#heading) are always valid
->     if (targetPath.split("#")[0].endsWith(".md")) return true;
+>     // External URLs and app URIs are never vault links
+>     if (/^[a-z][a-z0-9+.-]*:/i.test(targetPath)) return true;
+>
+>     // Links to a day in a journal (navigation, or a planned entry) are never bad links
+>     const targetFile = targetPath.split("#")[0].split("/").pop();
+>     if (sourcePath.startsWith("Daily-Bullet-Journal/") && /^\d{4}_\d{2}_\d{2}(\.md)?$/.test(targetFile)) return true;
+>
+>     // Markdown links (e.g. [text](../folder/note.md)) carry a path: resolve it against the source file
+>     if (link.original?.includes("](")) {
+>         const resolvedPath = resolveLinkPath(targetPath.split("#")[0], sourcePath);
+>         return Boolean(
+>             app.vault.getAbstractFileByPath(resolvedPath) ||
+>             app.metadataCache.getFirstLinkpathDest(resolvedPath, sourcePath)
+>         );
+>     }
 >
 >     // https://docs.obsidian.md/Reference/TypeScript+API/MetadataCache/getFirstLinkpathDest
 >     return Boolean(app.metadataCache.getFirstLinkpathDest(targetPath, sourcePath));
@@ -232,19 +250,9 @@ dv.table(
 >         const cache = app.metadataCache.getFileCache(file);
 >         if (!cache) continue;
 >
->         // For journals, pre-read lines so we can identify intentional navigation links (◀/▶)
->         let fileContent = null;
->         if (file.path.includes("Daily-Bullet-Journal")) {
->             const content = await app.vault.read(file);
->             fileContent = content.split("\n");
->         }
->
 >         const base = { fileName: file.basename, filePath: file.path };
 >
 >         for (const link of (cache.links || [])) {
->             // Skip links on navigation lines (◀ prev | next ▶) in journals
->             const line = fileContent?.[link.position.start.line] ?? "";
->             if (line.includes("◀") || line.includes("▶")) continue;
 >             // e.g. [[Some Page That Doesn’t Exist]]
 >             if (!isValidLink(link, file.path)) {
 >                 badLinks.push({ ...base, lineNumber: link.position.start.line + 1 });
@@ -280,11 +288,13 @@ dv.table(
 > dv.header(4, "❥ Bad Embeds");
 > dv.list(embedResults);
 >
+> const linkedPaths = getLinkedPaths();
+>
 > dv.header(4, "❥ Orphaned Images");
-> dv.list(findOrphanedImages());
+> dv.list(findOrphanedImages(linkedPaths));
 >
 > dv.header(4, "❥ Orphaned Notes");
-> dv.list(findOrphanedNotes());
+> dv.list(findOrphanedNotes(linkedPaths));
 >
 > ```
 
@@ -328,9 +338,9 @@ dv.table(
 > ```dataviewjs
 > const { Utils } = await cJS();
 >
-> let today = dv.date("today");
+> const today = dv.date("today");
 >
-> let pages = await Utils.getJournalsURLs(dv,
+> const pages = await Utils.getJournalsURLs(dv,
 >   p => p.date &&
 >   p.date.day === today.day &&
 >   p.date.month === today.month &&
@@ -408,19 +418,19 @@ const { Utils } = await cJS();
 
 // https://huam.ing/dear-today-me
 
-let fileContentLifePhilosophy = await dv.io.load("Dear-Today-Me/index.md");
+const fileContentLifePhilosophy = await dv.io.load("Dear-Today-Me/index.md");
 
-let allParagraphs = fileContentLifePhilosophy.split("\n\n");
+const allParagraphs = fileContentLifePhilosophy.split("\n\n");
 
 // Skip frontmatter, salutation, and closing lines
-let selectedParagraphs = allParagraphs.slice(2, allParagraphs.length - 2);
+const selectedParagraphs = allParagraphs.slice(2, allParagraphs.length - 2);
 
-let randomParagraph = Utils.getRandomItem(selectedParagraphs);
+const randomParagraph = Utils.getRandomItem(selectedParagraphs);
 
-let lineNumber = fileContentLifePhilosophy.split("\n")
+const lineNumber = fileContentLifePhilosophy.split("\n")
                     .findIndex(line => line.includes(randomParagraph)) + 1;
 
-let editURI = await Utils.buildObsidianOpenFileURI(
+const editURI = await Utils.buildObsidianOpenFileURI(
     "Dear-Today-Me/index.md",
     lineNumber
 );
@@ -439,15 +449,15 @@ const reminders = JSON.parse(
     await dv.io.load(Utils.getRandomFile("Evergreen-Lists", isListExport).path)
 ).reminders;
 
-let reminderWithSubtasks = reminders.filter(
+const reminderWithSubtasks = reminders.filter(
     r => r.subtasks.length > 0
 );
 
-let randomReminder = Utils.getRandomItem(reminderWithSubtasks);
+const randomReminder = Utils.getRandomItem(reminderWithSubtasks);
 
-let randomSubtask = Utils.getRandomItem(randomReminder.subtasks);
+const randomSubtask = Utils.getRandomItem(randomReminder.subtasks);
 
-let editURI2 = `shortcuts://run-shortcut?` +
+const editURI2 = `shortcuts://run-shortcut?` +
                 `name=${encodeURIComponent("_Search Reminders")}&` +
                 `input=${encodeURIComponent(randomSubtask.name)}`;
 
