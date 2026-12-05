@@ -4,41 +4,56 @@
     "type": "split",
     "children": [
       {
-        "id": "2f979ed98ca8204d",
+        "id": "f2fcb27ecbb9dc1c",
         "type": "tabs",
         "children": [
           {
-            "id": "2481ce58cd5a67e3",
+            "id": "7098290486dea82c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_01"
+              "title": "Homepage"
             }
           },
           {
-            "id": "8f2161b4603cacce",
+            "id": "e12c1f39c9d78c01",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/cultivate-a-strong-bias-towards-action.md",
+                "file": "Evergreen-Notes/Permanent-Notes/resilience.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "cultivate-a-strong-bias-towards-action"
+              "title": "resilience"
+            }
+          },
+          {
+            "id": "5845251f98ae5434",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evergreen-Notes/Permanent-Notes/courage-is-knowing-what-not-to-fear.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "courage-is-knowing-what-not-to-fear"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -72,7 +87,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"typewriter\"",
+                "query": "Alfred Nobel",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -242,53 +257,53 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "8f2161b4603cacce",
+  "active": "5845251f98ae5434",
   "lastOpenFiles": [
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
-    "Homepage.md",
-    "Today-I-Learned/posts/turn-thinking-off-on-a-reasoning-model.md",
-    "Today-I-Learned/posts/manage-your-dotfiles.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_02.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_03.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_04.md",
-    "Slash/beliefs.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_04.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_04.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_04.md",
+    "Evergreen-Notes/Permanent-Notes/resilience.md",
+    "Evergreen-Notes/Permanent-Notes/the-growth-mindset.md",
     "Slash/mantras.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_04.md",
-    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_04.md",
-    "Daily-Bullet-Journal/journals/2020/12-December/2020_12_04.md",
+    "Brainfoodie/posts/the-wound-is-the-place-where-the-light-enters-you.md",
+    "Homepage.md",
+    "Brainfoodie/posts/use-the-difficulty.md",
+    "Blog/posts/20261021.md",
+    "Evergreen-Notes/Permanent-Notes/use-the-difficulty.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_15.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_07.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_05.md",
+    "Slash/values.md",
+    "Daily-Bullet-Journal/journals/2026/06-June/2026_06_06.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
+    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.json",
+    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.csv",
+    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.png",
+    "Deep-Work-Machine/Number of Words/2026/11-November",
+    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.json",
+    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.csv",
+    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.png",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261205163109.png",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments",
+    "%2FDaily-Bullet-Journal%2Fjournals%2F2026%2F12-December%2F2026_12_05.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_04.md",
+    "Drafts/Untitled 3.md",
+    "Drafts/Untitled 2.md",
+    "Drafts/Untitled 1.md",
+    "Drafts/Untitled 14.md",
+    "Drafts/Untitled 13.md",
+    "Drafts/Untitled 12.md",
+    "Drafts/Untitled 11.md",
+    "Drafts/Untitled 10.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_05 1.md",
+    "Drafts/Untitled 9.md",
+    "Deep-Work-Machine/Number of Flows/2026/11-November",
+    "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261205054628.png",
+    "Evergreen-Notes/Permanent-Notes/_attachments",
     "Daily-Bullet-Journal/journals/2020/12-December",
-    "temp.md",
-    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/Pasted image 20261204115634.png",
-    "Evergreen-Notes/Permanent-Notes/adaptability.md",
-    "Dear-Today-Me/index.md",
-    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_09.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_27.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_25.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/ee01347e3a2f990821a580fbbac3ab81.png",
     "Daily-Bullet-Journal/journals/2015/12-December",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/786a7385ace70b24625daf224653bf4e.png",
-    "Scripts/insert-ruby.sh",
-    "Daily-Bullet-Journal/journals/2021/12-December",
-    "Daily-Bullet-Journal/journals/2018/12-December",
-    "Daily-Bullet-Journal/journals/2026/12-December",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/6bda401d3e10b32c931cad65c7cc432d.png",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/ee17d09f5749492aac9e02a574645d8b.png",
     "Daily-Bullet-Journal/journals/2022/11-November/_attachments/00c189284f49fb769ac7e490cbae3b25.png",
-    "Daily-Bullet-Journal/journals/2022/11-November/_attachments/ce5782d8ff8d88d071b98c2e1f29c17b.png",
-    "Daily-Bullet-Journal/journals/2022/11-November/_attachments",
-    "Brainfoodie/posts/_attachments/972e987d2fb53d9f5712a131f948afaa.jpeg",
-    "Brainfoodie/posts/_attachments",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/972e987d2fb53d9f5712a131f948afaa.jpeg",
-    "Blog/posts/_attachments/Pasted image 20261125170139.png",
-    "Blog/posts/_attachments/Pasted image 20261125171429.png",
-    "Blog/posts/_attachments",
-    "Bookmarks/youtube-videos.json"
+    "Daily-Bullet-Journal/journals/2022/11-November/_attachments/ce5782d8ff8d88d071b98c2e1f29c17b.png"
   ]
 }
