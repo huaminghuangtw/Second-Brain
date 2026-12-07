@@ -4,22 +4,37 @@
     "type": "split",
     "children": [
       {
-        "id": "4b493dd4ac456627",
+        "id": "4f46838f9bccc288",
         "type": "tabs",
         "children": [
           {
-            "id": "dd9d3fced090a76f",
+            "id": "ab21f031d7c6744f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_06"
+              "title": "Homepage"
+            }
+          },
+          {
+            "id": "c068b1d9954acc64",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AdaptX/posts/30-things-ive-learned-in-30-years.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "30-things-ive-learned-in-30-years"
             }
           }
         ]
@@ -56,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "還想",
+                "query": "絲瓜",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -226,34 +241,39 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "dd9d3fced090a76f",
+  "active": "ab21f031d7c6744f",
   "lastOpenFiles": [
+    "AdaptX/posts/30-things-ive-learned-in-30-years.md",
+    "Slash/beliefs.md",
+    "Evergreen-Notes/Permanent-Notes/the-long-path-is-the-shortcut.md",
+    "Blog/posts/20261021.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_07.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_07.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_07.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/_attachments/Pasted image 20261207144440.png",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_07.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_06.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_07.md",
+    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_07.md",
     "Homepage.md",
+    "Daily-Bullet-Journal/journals/2020/12-December/2020_12_07.md",
+    "temp.md",
+    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_31.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/_attachments/Pasted image 20261207132838.png",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261207132803.png",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_03.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/_attachments/Pasted image 20261207132740.png",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_15.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261207090233.png",
+    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_28.md",
+    "Slash/uses.md",
     "Evergreen-Notes/Permanent-Notes/why-we-exist.md",
     "Daily-Bullet-Journal/journals/2026/06-June/2026_06_21.md",
     "Evergreen-Notes/Fleeting-Notes.md",
     "Daily-Bullet-Journal/journals/2024/09-September/2024_09_11.md",
-    "Blog/posts/20261021.md",
     "Evergreen-Notes/Permanent-Notes/delayed-gratification.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_06.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_06.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_06.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_05.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_06.md",
-    "Evergreen-Notes/Permanent-Notes/push-your-limits.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_15.md",
-    "Slash/values.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_05.md",
-    "Brainfoodie/posts/the-future-were-building-and-boring.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_12.md",
-    "Slash/about.md",
-    "Daily-Bullet-Journal/journals/2026/06-June/2026_06_20.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_07.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_03.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_31.md",
-    "Evergreen-Notes/Permanent-Notes/resilience.md",
-    "Microblog/posts/2026-10-07.md",
     "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.json",
     "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.csv",
     "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.png",
@@ -268,11 +288,6 @@
     "Evergreen-Notes/Permanent-Notes/_attachments",
     "Daily-Bullet-Journal/journals/2020/12-December",
     "Daily-Bullet-Journal/journals/2026/11-November/_attachments/ee01347e3a2f990821a580fbbac3ab81.png",
-    "Daily-Bullet-Journal/journals/2015/12-December",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/786a7385ace70b24625daf224653bf4e.png",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/6bda401d3e10b32c931cad65c7cc432d.png",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/ee17d09f5749492aac9e02a574645d8b.png",
-    "Daily-Bullet-Journal/journals/2022/11-November/_attachments/00c189284f49fb769ac7e490cbae3b25.png",
-    "Daily-Bullet-Journal/journals/2022/11-November/_attachments/ce5782d8ff8d88d071b98c2e1f29c17b.png"
+    "Daily-Bullet-Journal/journals/2015/12-December"
   ]
 }
