@@ -1,100 +1,70 @@
 {
   "main": {
-    "id": "37209ea8b13025e8",
+    "id": "332f69aecc3627b1",
     "type": "split",
     "children": [
       {
-        "id": "c365b26c6839e820",
+        "id": "650305891ac8e535",
         "type": "tabs",
         "children": [
           {
-            "id": "8fb15b5ac00de16d",
+            "id": "7d8272dfc064cf01",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_05.md",
+                "file": "Daily-Bullet-Journal/journals/2025/12-December/2025_12_05.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_05"
+              "title": "2025_12_05"
             }
           },
           {
-            "id": "b4999bb567c67bd6",
+            "id": "74182ad0015c2518",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
+                "file": "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
                 "mode": "source",
-                "source": false,
+                "source": true,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_11_26"
+              "title": "how-to-use-ai-effectively"
             }
           },
           {
-            "id": "a97f8241cbf08942",
+            "id": "33099fca9f935b16",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_09.md",
+                "file": "Brainfoodie/posts/how-i-work-with-agents.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_09"
+              "title": "how-i-work-with-agents"
             }
           },
           {
-            "id": "498af5de2366f319",
+            "id": "b93bc055460564e8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/05-May/2026_05_09.md",
+                "file": "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_05_09"
-            }
-          },
-          {
-            "id": "cadc0a04a8583131",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "2026_11_28"
-            }
-          },
-          {
-            "id": "482b6ce2d3cd0f4b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "2026_11_30"
+              "title": "how-to-use-ai-effectively"
             }
           }
         ],
@@ -104,15 +74,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "869a321e038ccb27",
+    "id": "564b7114456544b3",
     "type": "split",
     "children": [
       {
-        "id": "d17112d90a56eff2",
+        "id": "b28e682bdef4e8c5",
         "type": "tabs",
         "children": [
           {
-            "id": "3bde8eac9553327e",
+            "id": "553405f173f5671a",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -127,17 +97,17 @@
             }
           },
           {
-            "id": "26dce5ad09ea52ce",
+            "id": "c70b0c6f30c844db",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "富不過三代",
+                "query": "麒麟臂",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabeticalReverse"
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -148,105 +118,24 @@
       }
     ],
     "direction": "horizontal",
-    "width": 475.4637451171875,
+    "width": 300,
     "collapsed": true
   },
   "right": {
-    "id": "788977113be17e7b",
+    "id": "be7a558d73ce3a60",
     "type": "split",
     "children": [
       {
-        "id": "dcc7ab71a02d447d",
+        "id": "4431c39b73050394",
         "type": "tabs",
         "children": [
           {
-            "id": "a048e6e8463195bb",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "alphabetical",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
-            }
-          },
-          {
-            "id": "f9ad24708b63a5fe",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "All properties"
-            }
-          },
-          {
-            "id": "c81ce9121ceff1ab",
-            "type": "leaf",
-            "state": {
-              "type": "localgraph",
-              "state": {
-                "file": "Blog/posts/20260205.md",
-                "options": {
-                  "collapse-filter": true,
-                  "search": "",
-                  "localJumps": 1,
-                  "localBacklinks": true,
-                  "localForelinks": true,
-                  "localInterlinks": false,
-                  "showTags": false,
-                  "showAttachments": false,
-                  "hideUnresolved": false,
-                  "collapse-color-groups": true,
-                  "colorGroups": [],
-                  "collapse-display": true,
-                  "showArrow": false,
-                  "textFadeMultiplier": 0,
-                  "nodeSizeMultiplier": 1,
-                  "lineSizeMultiplier": 1,
-                  "collapse-forces": true,
-                  "centerStrength": 0.518713248970312,
-                  "repelStrength": 10,
-                  "linkStrength": 1,
-                  "linkDistance": 250,
-                  "scale": 1,
-                  "close": false
-                }
-              },
-              "icon": "lucide-git-fork",
-              "title": "Local graph"
-            }
-          },
-          {
-            "id": "1aa67ce1d6af52b7",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "Newsletter/posts/enoughness-19.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline"
-            }
-          },
-          {
-            "id": "3e7662499b611a7f",
+            "id": "d30d19c81f9baf51",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
+                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -260,12 +149,12 @@
             }
           },
           {
-            "id": "96439ec58a8c8dad",
+            "id": "316ef53ed125c5f3",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/10-October/2026_10_24.md",
+                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -274,23 +163,67 @@
             }
           },
           {
-            "id": "8aa56de85b0a0f48",
+            "id": "5c64198e9fc36584",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "449f3a298528b858",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9560dda130c2a7eb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "ba64976a8bd3cc40",
             "type": "leaf",
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Homepage.md"
+                "file": "Brainfoodie/posts/how-i-work-with-agents.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 388.4659423828125,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
@@ -302,53 +235,33 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "a97f8241cbf08942",
+  "active": "33099fca9f935b16",
   "lastOpenFiles": [
-    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_09.md",
-    "Slash/values.md",
-    "Evergreen-Notes/Permanent-Notes/be-careful-how-you-are-talking-to-yourself.md",
-    "Evergreen-Notes/Permanent-Notes/scarcity-creates-a-mindset-that-perpetuates-scarcity.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_09.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_30.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Daily-Bullet-Journal/journals/2026/04-April/2026_04_14.md",
-    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_27.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_19.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_27.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_25.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_05.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_04.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_03.md",
-    "Homepage.md",
-    "Evergreen-Notes/Permanent-Notes/attention.md",
+    "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
+    "Brainfoodie/posts/how-i-work-with-agents.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_05.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_08.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_02.md",
-    "Daily-Bullet-Journal/journals/2026/04-April/2026_04_13.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_09.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_09.md",
-    "Evergreen-Lists/life-pro-tip/life-pro-tip 2.pdf",
-    "Daily-Bullet-Journal/journals/2025/12-December/_attachments/bee3bdc31395c47e9d3a548fdd601df1.png",
-    "Daily-Bullet-Journal/journals/2026/10-October/_attachments/ff2635687f4bf44a040cc78bdf3a8a88.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/bcd1f067548771d63ab3c7129ab8c3e4.png",
-    "Daily-Bullet-Journal/journals/2026/10-October/_attachments/3323d1d54e4a7d7cef47bf522ceb22b3.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/7ddf34679ca1047374919015604f3045.png",
-    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.json",
-    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.csv",
-    "Deep-Work-Machine/Number of Words/2026/11-November/number-of-words_2026-11.png",
-    "Deep-Work-Machine/Number of Words/2026/11-November",
-    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.json",
-    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.csv",
-    "Deep-Work-Machine/Number of Flows/2026/11-November/number-of-flows_2026-11.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/8ab56d2cff55bbd03c4f837204f3e8d6.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments",
-    "Deep-Work-Machine/Number of Flows/2026/11-November",
-    "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261205054628.png",
-    "Evergreen-Notes/Permanent-Notes/_attachments",
-    "Daily-Bullet-Journal/journals/2020/12-December",
-    "Daily-Bullet-Journal/journals/2026/11-November/_attachments/ee01347e3a2f990821a580fbbac3ab81.png"
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_09.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_10.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
+    "Homepage.md",
+    "Daily-Bullet-Journal/journals/2024/06-June/2024_06_23.md",
+    "Evergreen-Notes/Permanent-Notes/intentional-living.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "AdaptX/posts/the-monkey-and-pedestal-mindset.md",
+    "Evergreen-Notes/Permanent-Notes/money.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_10.md",
+    "Slash/values.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_10.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_10.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_10.md",
+    "Daily-Bullet-Journal/journals/2015/12-December/2015_12_10.md",
+    "Slash/dont.md",
+    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_27.md",
+    "Evergreen-Notes/Permanent-Notes/antilibrary.md",
+    "Evergreen-Notes/Permanent-Notes/readers-are-leaders.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md"
   ]
 }
