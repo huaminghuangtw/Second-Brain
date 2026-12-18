@@ -4,71 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "a7c579653aa43de8",
+        "id": "a6df52638850d727",
         "type": "tabs",
         "children": [
           {
-            "id": "955a5b6834ca1867",
+            "id": "afe2df01a190021d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_17.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_17"
-            }
-          },
-          {
-            "id": "2ceb17e60b4b8910",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/scarcity-creates-a-mindset-that-perpetuates-scarcity.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "scarcity-creates-a-mindset-that-perpetuates-scarcity"
-            }
-          },
-          {
-            "id": "05945e487468c2fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily-Bullet-Journal/journals/2023/09-September/2023_09_02.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "2023_09_02"
-            }
-          },
-          {
-            "id": "21232e87b31b14a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/sell-the-truth.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "sell-the-truth"
+              "title": "Homepage"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -102,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"The Obstacle is the Way\"",
+                "query": "\"rent-free\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -212,7 +166,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Brainfoodie/posts/rich-dad-poor-dad.md"
+                "file": "Homepage.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -235,38 +189,40 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "21232e87b31b14a7",
+  "active": "afe2df01a190021d",
   "lastOpenFiles": [
-    "Evergreen-Notes/Permanent-Notes/persuation-and-negotiation.md",
-    "Evergreen-Notes/Permanent-Notes/sell-the-truth.md",
-    "Daily-Bullet-Journal/journals/2023/09-September/2023_09_02.md",
-    "Evergreen-Notes/Permanent-Notes/resilience.md",
-    "Evergreen-Notes/Permanent-Notes/charisma.md",
-    "Brainfoodie/posts/rich-dad-poor-dad.md",
-    "Life-Notes/Running/taiwan-marathon.md",
-    "Evergreen-Notes/Permanent-Notes/scarcity-creates-a-mindset-that-perpetuates-scarcity.md",
-    "Life-Notes/Running/2026-marathon-training.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_17.md",
+    "Microblog/posts/2026-12-18.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_31.md",
+    "Daily-Bullet-Journal/journals/2025/08-August/2025_08_05.md",
+    "Evergreen-Notes/Permanent-Notes/discipline-equals-freedom.md",
     "Homepage.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_17.md",
-    "Slash/about.md",
-    "Blog/posts/20251219.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_17.md",
-    "Daily-Bullet-Journal/journals/2024/10-October/2024_10_01.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_17.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_17.md",
-    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_17.md",
-    "Daily-Bullet-Journal/journals/2017/12-December/2017_12_17.md",
-    "Daily-Bullet-Journal/journals/2016/12-December/2016_12_17.md",
-    "Daily-Bullet-Journal/journals/2017/12-December",
-    "Evergreen-Notes/Permanent-Notes/how-to-be-a-better-runner.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_18.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_18.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_18.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_18.md",
+    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_18.md",
     "temp.md",
     "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_16.md",
-    "Brainfoodie/posts/use-the-difficulty.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_18.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261218140152.png",
+    "Evergreen-Notes/Permanent-Notes/you-dont-need-to-be-liked-to-be-loved.md",
+    "Evergreen-Notes/Permanent-Notes/charisma.md",
+    "Microblog/posts/2026-12-15.md",
+    "Slash/about.md",
+    "Blog/posts/20261021.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "Evergreen-Notes/Permanent-Notes/always-keep-going.md",
+    "Slash/beliefs.md",
+    "Weekly-Mindware-Update/issues/2025/2025w38.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_17.md",
+    "Evergreen-Notes/Permanent-Notes/why-is-it-so-hard-to-just-do-the-work.md",
+    "Evergreen-Notes/Permanent-Notes/learning-is-the-single-best-investment-that-you-can-make-for-your-time.md",
+    "Evergreen-Notes/Permanent-Notes/frameworks-to-structure-your-day.md",
+    "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261218111837.png",
+    "Evergreen-Notes/Permanent-Notes/_attachments",
+    "Daily-Bullet-Journal/journals/2017/12-December",
     "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261217082452.png",
     "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261217082313.png",
-    "Evergreen-Notes/Permanent-Notes/_attachments",
     "Blog/posts/_attachments/stick-figure.png",
     "Blog/posts/_attachments/sisyphus.png",
     "Blog/posts/_attachments",
@@ -274,8 +230,6 @@
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/406848071ad67192739778039053da42.png",
     "Daily-Bullet-Journal/journals/2019/12-December",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/1ea0c6dbef3e773e97cadf07b62b6bd7.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/52470ea2bfaaf45d533aaaaa7d9335e4.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/b9eef15aab1dcb4c550b784df62c30eb.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/837f5ee1619b91893250f988c315eaab.png"
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/52470ea2bfaaf45d533aaaaa7d9335e4.png"
   ]
 }
