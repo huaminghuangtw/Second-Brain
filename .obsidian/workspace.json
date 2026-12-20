@@ -4,112 +4,37 @@
     "type": "split",
     "children": [
       {
-        "id": "33566dfae2f79a7f",
+        "id": "14a3f7b9fea52bae",
         "type": "tabs",
         "children": [
           {
-            "id": "2a77b57c7af1f581",
+            "id": "2620759b0d72075f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_12_19"
+              "title": "2026_12_20"
             }
           },
           {
-            "id": "029e32f6d9062033",
+            "id": "d9183d9865e9739f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/11-November/2026_11_23.md",
+                "file": "Slash/about.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "2026_11_23"
-            }
-          },
-          {
-            "id": "0187ae88da047fba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Slash/beliefs.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "beliefs"
-            }
-          },
-          {
-            "id": "dbe286807cbc15ae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/simple-is-beautiful.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "simple-is-beautiful"
-            }
-          },
-          {
-            "id": "df67c1d97f226e29",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/startups.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "startups"
-            }
-          },
-          {
-            "id": "1d902c0ccc76b32d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/you-can-achieve-anything-if-you-focus-on-one-thing-at-a-time.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "you-can-achieve-anything-if-you-focus-on-one-thing-at-a-time"
-            }
-          },
-          {
-            "id": "7449a056738aa902",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evergreen-Notes/Permanent-Notes/leadership.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "leadership"
+              "title": "about"
             }
           }
         ]
@@ -146,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"Leadership is solving problems\"",
+                "query": "\"ryo lu\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -241,7 +166,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
+                "file": "Homepage.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -249,21 +174,9 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "ba64976a8bd3cc40",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md"
-              },
-              "icon": "lucide-info",
-              "title": "File properties"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -279,34 +192,36 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2a77b57c7af1f581",
+  "active": "2620759b0d72075f",
   "lastOpenFiles": [
+    "Slash/about.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_01.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_20.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_20.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_14.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_23.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_20.md",
+    "Daily-Bullet-Journal/journals/2015/12-December/2015_12_20.md",
+    "Daily-Bullet-Journal/journals/2019/12-December/2019_12_20.md",
+    "Daily-Bullet-Journal/journals/2016/10-October/2016_10_02.md",
+    "Daily-Bullet-Journal/journals/2016/10-October/2016_10_23.md",
+    "Daily-Bullet-Journal/journals/2020/10-October/2020_10_10.md",
+    "Homepage.md",
+    "Blog/posts/20261021.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261220061028.png",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261220061001.png",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_19.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_23.md",
+    "Microblog/posts/2026-12-20.md",
+    "Daily-Bullet-Journal/journals/2025/10-October/2025_10_02.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_19.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_19.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_19.md",
     "Evergreen-Notes/Permanent-Notes/leadership.md",
     "Evergreen-Notes/Permanent-Notes/you-can-achieve-anything-if-you-focus-on-one-thing-at-a-time.md",
-    "Evergreen-Notes/Permanent-Notes/startups.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_23.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
-    "Slash/beliefs.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_18.md",
-    "Evergreen-Notes/Permanent-Notes/simple-is-beautiful.md",
-    "Homepage.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Daily-Bullet-Journal/journals/2025/10-October/2025_10_23.md",
-    "Slash/values.md",
-    "Slash/dont.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_14.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_28.md",
-    "Daily-Bullet-Journal/journals/2025/06-June/2025_06_30.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_27.md",
-    "Slash/about.md",
-    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_06.md",
-    "Drafts/_cold-hands.md",
-    "Evergreen-Notes/Permanent-Notes/attention-residue.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_26.md",
-    "Evergreen-Notes/Permanent-Notes/embrace-the-beauty-of-enoughness.md",
-    "Daily-Bullet-Journal/journals/2025/05-May/2025_05_10.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_25.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_24.md",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/Pasted image 20261219060550.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/fbc044800a36226427e037ddfe343b4d.png",
     "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261218111837.png",
@@ -318,8 +233,6 @@
     "Blog/posts/_attachments/sisyphus.png",
     "Blog/posts/_attachments",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/ce4d7df152a1d02a0ad598b950c3ad5c.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/406848071ad67192739778039053da42.png",
-    "Daily-Bullet-Journal/journals/2019/12-December",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/1ea0c6dbef3e773e97cadf07b62b6bd7.png"
+    "Daily-Bullet-Journal/journals/2019/12-December"
   ]
 }
