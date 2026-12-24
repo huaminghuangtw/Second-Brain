@@ -4,22 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "5271afbef1075746",
+        "id": "750e36beb477f117",
         "type": "tabs",
         "children": [
           {
-            "id": "e2495dd6dea35147",
+            "id": "f106f76868f54b35",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_23.md",
+                "file": "Slash/mantras.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026_12_23"
+              "title": "mantras"
             }
           }
         ]
@@ -56,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"The Science of Happiness\"",
+                "query": "心理戰",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -72,8 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "be7a558d73ce3a60",
@@ -151,7 +152,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Homepage.md",
+                "file": "Life-Notes/Finance/💰Personal Finance.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -166,7 +167,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Homepage.md"
+                "file": "Life-Notes/Finance/💰Personal Finance.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -182,6 +183,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "command-palette:Open command palette": false,
       "workspaces:Manage workspace layouts": false,
@@ -189,35 +191,35 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "e2495dd6dea35147",
+  "active": "f106f76868f54b35",
   "lastOpenFiles": [
-    "Brainfoodie/posts/the-science-of-happiness.md",
-    "Homepage.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_20.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_21.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_22.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_23.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_23.md",
-    "Slash/uses.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_23.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_23.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_23.md",
-    "Daily-Bullet-Journal/journals/2017/12-December/2017_12_23.md",
-    "Daily-Bullet-Journal/journals/2019/12-December/2019_12_23.md",
-    "temp.md",
-    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_22.md",
-    "Daily-Bullet-Journal/journals/2024/11-November/2024_11_08.md",
-    "iCloud/🧸 Things I didn’t know I needed.md",
-    "iCloud/_attachments/Pasted image 20261223114423.png",
-    "Brainfoodie/posts/things-that-arent-doing-the-thing.md",
-    "Blog/posts/20261021.md",
-    "Daily-Bullet-Journal/journals/2025/07-July/2025_07_30.md",
-    "Slash/beliefs.md",
-    "Evergreen-Notes/Permanent-Notes/why-we-exist.md",
     "Daily-Bullet-Journal/journals/2026/06-June/2026_06_22.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_24.md",
+    "iCloud/💰Personal Finance.md",
+    "Life-Notes/Finance/💰Personal Finance.md",
+    "Evergreen-Notes/Permanent-Notes/money.md",
+    "Evergreen-Notes/Permanent-Notes/be-grateful.md",
+    "Homepage.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_21.md",
     "Evergreen-Notes/Permanent-Notes/cultivate-a-strong-bias-towards-action.md",
-    "Evergreen-Notes/Permanent-Notes/what-success-means-to-me.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_22.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_23.md",
+    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_20.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_15.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_08.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_13.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_17.md",
+    "Daily-Bullet-Journal/journals/2026/01-January/2026_01_07.md",
+    "Evergreen-Notes/Permanent-Notes/how-to-prepare-for-a-marathon.md",
+    "Daily-Bullet-Journal/journals/2025/01-January/2025_01_28.md",
+    "Evergreen-Notes/Permanent-Notes/specialization-is-for-insects.md",
+    "Slash/about.md",
+    "Slash/dont.md",
+    "iCloud/_attachments/394a46eb514b7eff2e0fca0a89627b84.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/a14bc0b2b15d2264386af1361561635b.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/232a9169b235805dc204b8925deb21bb.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/1ab3a6fab31dfec0d13397a5bbc69441.png",

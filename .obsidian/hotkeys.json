@@ -133,7 +133,14 @@
       "key": "ArrowDown"
     }
   ],
-  "switcher:open": [],
+  "switcher:open": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "O"
+    }
+  ],
   "editor:open-search": [
     {
       "modifiers": [
@@ -1057,5 +1064,6 @@
       ],
       "key": "F"
     }
-  ]
+  ],
+  "switcher:search-file-menu": []
 }
