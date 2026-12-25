@@ -9,8 +9,14 @@ body {
   
   --p-spacing: 1.5em;
 
+  --line-height-tight: 1.5;
+  letter-spacing: 0.04em;
+
   --list-spacing: 0.2em;
   --list-bullet-size: 6px;
+
+  --tag-border-width: 1.5px !important;
+  --tag-border-color: rgba(var(--mono-rgb-100), 0.4) !important;
 
   --divider-color: none;
   --divider-color-hover: none;
@@ -47,10 +53,9 @@ body {
   --link-external-decoration-hover: underline;
 }
 
-.cm-hashtag,
-.tag {
-  border-color: rgba(var(--mono-rgb-100), 0.4) !important;
-  border-width: 1.5px !important;
+.markdown-rendered,
+.cm-sizer {
+  letter-spacing: normal;
 }
 
 .cm-hmd-frontmatter.cm-comment {
@@ -86,6 +91,7 @@ blockquote {
 }
 
 .markdown-preview-view :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code,
 kbd {
   background: rgba(var(--mono-rgb-100), 0.08);
   color: yellow;

@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "750e36beb477f117",
+        "id": "6d5108bece8a8ce8",
         "type": "tabs",
         "children": [
           {
-            "id": "f106f76868f54b35",
+            "id": "08f8c8cf9032759f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Slash/mantras.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "mantras"
+              "title": "2026_12_25"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "心理戰",
+                "query": "史特拉斯堡",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "be7a558d73ce3a60",
@@ -167,7 +168,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Life-Notes/Finance/💰Personal Finance.md"
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -191,34 +192,34 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f106f76868f54b35",
+  "active": "08f8c8cf9032759f",
   "lastOpenFiles": [
-    "Daily-Bullet-Journal/journals/2026/06-June/2026_06_22.md",
+    "Homepage.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_25.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_25.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_25.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_25.md",
+    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_25.md",
+    "Daily-Bullet-Journal/journals/2016/12-December/2016_12_25.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
+    "Slash/about.md",
+    "Microblog/posts/2026-12-08.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_24.md",
+    "Daily-Bullet-Journal/journals/2026/03-March/2026_03_31.md",
+    "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_18.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
+    "Drafts/_shortcutomation-business-plan.md",
+    "Slash/mantras.md",
+    "Daily-Bullet-Journal/journals/2026/06-June/2026_06_22.md",
     "iCloud/💰Personal Finance.md",
     "Life-Notes/Finance/💰Personal Finance.md",
     "Evergreen-Notes/Permanent-Notes/money.md",
     "Evergreen-Notes/Permanent-Notes/be-grateful.md",
-    "Homepage.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
     "Evergreen-Notes/Fleeting-Notes.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_21.md",
     "Evergreen-Notes/Permanent-Notes/cultivate-a-strong-bias-towards-action.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_22.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_23.md",
-    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_20.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_29.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_15.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_08.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_13.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_17.md",
-    "Daily-Bullet-Journal/journals/2026/01-January/2026_01_07.md",
-    "Evergreen-Notes/Permanent-Notes/how-to-prepare-for-a-marathon.md",
-    "Daily-Bullet-Journal/journals/2025/01-January/2025_01_28.md",
-    "Evergreen-Notes/Permanent-Notes/specialization-is-for-insects.md",
-    "Slash/about.md",
-    "Slash/dont.md",
     "iCloud/_attachments/394a46eb514b7eff2e0fca0a89627b84.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/a14bc0b2b15d2264386af1361561635b.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/232a9169b235805dc204b8925deb21bb.png",
