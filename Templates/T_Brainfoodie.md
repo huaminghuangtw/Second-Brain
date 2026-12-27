@@ -19,21 +19,28 @@ const categories = [
     "People"
 ];
 const noAuthorCategories = ["Parable", "Magazine"];
-const category = await tp.system.suggester(categories, categories, false, "🤖 Which one? ");
-let authorsInput = "";
+const category = title.startsWith("Collection")
+    ? "People"
+    : await tp.system.suggester(categories, categories, false, "🤖 Which one? ");
+if (!category) return;
+const collectionAuthor = title.match(/^Collection:\s*(.+)$/)?.[1] ?? "";
 let authorsOutput = "";
 if (!noAuthorCategories.includes(category)) {
-    authorsInput = (await tp.system.prompt("👤 Author(s)? (comma-separated)")) || "";
+    const authorsInput = (await tp.system.prompt("👤 Author(s)? (comma-separated)", collectionAuthor)) || "";
     const authorsList = authorsInput.split(",").map(a => a.trim()).filter(a => a);
-    authorsList.length > 1 ? authorsOutput = "[" + authorsList.join(", ") + "]" : authorsOutput = authorsList[0];
+    authorsOutput = authorsList.length > 1 ? `[${authorsList.join(", ")}]` : (authorsList[0] ?? "");
 }
+const cover = (await tp.system.prompt("🖼️ Cover URL (optional)"))?.trim() ?? "";
 -%>
 ---
 created: <% created %>
 title: <% title %>
 category: <% category %>
-<%* if (!noAuthorCategories.includes(category) && authorsOutput) { %>
+<%* if (authorsOutput) { %>
 authors: <% authorsOutput %>
+<%* } %>
+<%* if (cover) { %>
+cover: "<% cover %>"
 <%* } %>
 ---
 
