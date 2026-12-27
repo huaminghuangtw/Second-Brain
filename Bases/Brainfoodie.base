@@ -1,0 +1,14 @@
+filters: file.ext == "md" && file.inFolder("Brainfoodie/posts")
+views:
+  - type: table
+    name: By Category
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - title
+      - created
+      - file.name
+    sort:
+      - property: created
+        direction: DESC

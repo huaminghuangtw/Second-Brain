@@ -1,0 +1,44 @@
+filters: file.ext == "md" && file.inFolder("Daily-Bullet-Journal/journals")
+formulas:
+  year: note.date.year
+  locationGroup: if(note.location, note.location)
+views:
+  - type: table
+    name: On This Day
+    filters:
+      and:
+        - note.date != null
+        - note.date.day == today().day
+        - note.date.month == today().month
+        - note.date.year != today().year
+    order:
+      - file.name
+      - date
+      - dayOfWeek
+    sort:
+      - property: date
+        direction: DESC
+  - type: kanban
+    name: By Location
+    groupBy:
+      property: formula.locationGroup
+      direction: ASC
+    order:
+      - file.name
+      - date
+    sort:
+      - property: date
+        direction: DESC
+  - type: kanban
+    name: By Date
+    groupBy:
+      property: formula.year
+      direction: DESC
+    order:
+      - file.name
+      - date
+      - dayOfWeek
+      - location
+    sort:
+      - property: date
+        direction: DESC

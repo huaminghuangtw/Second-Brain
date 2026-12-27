@@ -1,0 +1,56 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - file.inFolder("AdaptX/posts")
+        - file.inFolder("Blog/posts")
+        - file.inFolder("Brainfoodie/posts")
+        - file.inFolder("Drafts")
+        - file.inFolder("Microblog/posts")
+        - file.inFolder("Newsletter/posts")
+        - file.inFolder("Shortcutomation/posts")
+        - file.inFolder("Today-I-Learned/posts")
+formulas:
+  collection: file.folder.split("/")[0]
+properties:
+  formula.collection:
+    displayName: Collection
+views:
+  - type: table
+    name: Drafts
+    filters: note.draft == true || file.inFolder("Drafts")
+    groupBy:
+      property: formula.collection
+      direction: ASC
+    order:
+      - file.name
+      - title
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: created
+        direction: ASC
+    summaries:
+      file.name: Filled
+  - type: table
+    name: Published
+    filters: note.draft != true && note.created >= today() - "7d"
+    order:
+      - file.name
+      - created
+      - formula.collection
+    sort:
+      - property: created
+        direction: DESC
+      - property: title
+        direction: ASC
+  - type: table
+    name: Featured
+    filters: file.inFolder("AdaptX/posts") && note.featured == true
+    order:
+      - file.name
+      - title
+      - created
+    sort:
+      - property: created
+        direction: DESC
