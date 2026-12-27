@@ -5,6 +5,7 @@
 # But keep these files and folders
 !index.md
 !Homepage.md
+!/Bases
 !/Templates
 !/Scripts
 !.pandoc
