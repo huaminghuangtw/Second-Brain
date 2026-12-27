@@ -10,7 +10,7 @@ body {
   --p-spacing: 1.5em;
 
   --line-height-tight: 1.5;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
 
   --list-spacing: 0.2em;
   --list-bullet-size: 6px;
@@ -91,7 +91,7 @@ blockquote {
 }
 
 .markdown-preview-view :not(pre) > code,
-.cm-s-obsidian span.cm-inline-code,
+.cm-s-obsidian .cm-line:not(.HyperMD-codeblock) span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-indented-code):not(.obsidian-search-match-highlight),
 kbd {
   background: rgba(var(--mono-rgb-100), 0.08);
   color: yellow;

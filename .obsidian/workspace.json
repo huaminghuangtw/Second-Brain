@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "6d5108bece8a8ce8",
+        "id": "9f68b679af1b54ab",
         "type": "tabs",
         "children": [
           {
-            "id": "08f8c8cf9032759f",
+            "id": "3efb0ea00eff23bf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026_12_25"
+              "title": "Homepage"
             }
           }
         ]
@@ -58,10 +58,10 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "史特拉斯堡",
+                "query": "\"陳洪龍\"",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabeticalReverse"
               },
@@ -69,8 +69,7 @@
               "title": "Search"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -91,7 +90,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -110,7 +109,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Today-I-Learned/posts/llmstxt-is-a-map-for-reading-not-a-rule-for-crawling.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -168,7 +167,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md"
+                "file": "Homepage.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -189,37 +188,45 @@
       "command-palette:Open command palette": false,
       "workspaces:Manage workspace layouts": false,
       "obsidian-shellcommands:Shell commands: Custom variables": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "bases:Create new base": false
     }
   },
-  "active": "08f8c8cf9032759f",
+  "active": "3efb0ea00eff23bf",
   "lastOpenFiles": [
+    "Bases/Brainfoodie.base",
     "Homepage.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_25.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_25.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_25.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_25.md",
-    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_25.md",
-    "Daily-Bullet-Journal/journals/2016/12-December/2016_12_25.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
+    "Bases/Journals.base",
+    "Bases/Writing.base",
+    "Drafts/Untitled.md",
+    "Bases/Context.base",
+    "Daily-Bullet-Journal/journals/2022/08-August/2022_08_30.md",
+    "Daily-Bullet-Journal/journals/2015/03-March/2015_03_02.md",
+    "Drafts/_adaptx-phone-school.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
+    "Bases/Evergreen-Notes.base",
+    "Bases",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_26.md",
+    "Evergreen-Notes/Permanent-Notes/a-friend-to-all-is-a-friend-to-none.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
     "Slash/about.md",
-    "Microblog/posts/2026-12-08.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_24.md",
-    "Daily-Bullet-Journal/journals/2026/03-March/2026_03_31.md",
-    "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_18.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
-    "Drafts/_shortcutomation-business-plan.md",
-    "Slash/mantras.md",
-    "Daily-Bullet-Journal/journals/2026/06-June/2026_06_22.md",
-    "iCloud/💰Personal Finance.md",
-    "Life-Notes/Finance/💰Personal Finance.md",
-    "Evergreen-Notes/Permanent-Notes/money.md",
-    "Evergreen-Notes/Permanent-Notes/be-grateful.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_13.md",
+    "Daily-Bullet-Journal/journals/2025/01-January/2025_01_06.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_27.md",
+    "Brainfoodie/posts/collection-dalai-lama.md",
+    "Microblog/posts/2025-12-27.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_27.md",
+    "Microblog/posts/2024-12-27.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_27.md",
+    "Evergreen-Notes/Permanent-Notes/kindness.md",
     "Evergreen-Notes/Fleeting-Notes.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_21.md",
-    "Evergreen-Notes/Permanent-Notes/cultivate-a-strong-bias-towards-action.md",
+    "Evergreen-Notes/Permanent-Notes/why-we-exist.md",
+    "iCloud/Travelling Ideas.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_18.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_26.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/_attachments/e05c2a26228a13bb06463f8d10ad622b.png",
+    "Daily-Bullet-Journal/journals/2024/12-December/_attachments/176855ae1ffe9a057b83c4dde8a881fd.png",
     "iCloud/_attachments/394a46eb514b7eff2e0fca0a89627b84.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/a14bc0b2b15d2264386af1361561635b.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/232a9169b235805dc204b8925deb21bb.png",
@@ -228,10 +235,8 @@
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/6dda232792ed77392cc0d9e8f4669ada.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/4c2966e57b26d5ac6ca669f93948d756.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/fbc044800a36226427e037ddfe343b4d.png",
-    "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261218111837.png",
     "Evergreen-Notes/Permanent-Notes/_attachments",
     "Daily-Bullet-Journal/journals/2017/12-December",
-    "Evergreen-Notes/Permanent-Notes/_attachments/Pasted image 20261217082452.png",
     "Blog/posts/_attachments",
     "Daily-Bullet-Journal/journals/2019/12-December"
   ]

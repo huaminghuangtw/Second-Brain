@@ -1,5 +1,5 @@
 {
-  "version": "4.3.0",
+  "version": "4.5.1",
   "templates": {
     "common": {
       "main": "title",
@@ -34,6 +34,8 @@
     "explorer": {
       "enabled": false,
       "sort": false,
+      "folderTitles": false,
+      "indexNoteName": "index.md",
       "templates": {
         "main": "",
         "fallback": ""
