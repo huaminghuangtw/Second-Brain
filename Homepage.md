@@ -1,5 +1,5 @@
 ---
-modified: 2026-12-03
+modified: 2026-12-27
 ---
 
 
@@ -129,52 +129,17 @@ dv.table(
 
 ---
 
-> [!example]- Drafts
+> [!example]- Writing
 >
-> ```dataviewjs
-> const { Utils } = await cJS();
->
-> const rootFolder = (p) => p.file.folder.split("/")[0];
-> const isDraft = (p) => rootFolder(p) === "Drafts" || (p.draft === true && Boolean(Utils.getPageCreatedAt(dv, p)));
->
-> const drafts = dv.pages()
->     .where(isDraft)
->     .sort(p => Utils.getPageCreatedAt(dv, p), "desc")
->     .groupBy(rootFolder);
->
-> for (const { key, rows } of drafts.sort(g => g.key)) {
->     dv.header(4, `❥ ${key}`);
->     dv.list(rows.map(p => dv.fileLink(p.file.path, false, Utils.getPageTitle(p))));
-> }
-> ```
+> ![[Bases/Writing.base]]
 
-> [!example]- Published
+> [!example]- Journals
 >
-> ```dataviewjs
-> const { Utils } = await cJS();
+> ![[Bases/Journals.base]]
+
+> [!example]- Brainfoodie
 >
-> const today = dv.date("today");
-> const since = today.minus({ days: 7 });
->
-> const daysAgo = (date) => {
->     const days = today.startOf("day").diff(date.startOf("day"), "days").days;
->     return days === 0 ? "Today" : `${days} day${days === 1 ? "" : "s"} ago`;
-> };
->
-> const published = dv.pages()
->     .where(p => p.draft !== true)
->     .where(p => {
->         const date = Utils.getPageCreatedAt(dv, p);
->         return date && date >= since && date <= today;
->     })
->     .sort(p => Utils.getPageCreatedAt(dv, p), "desc")
->     .groupBy(p => Utils.getPageCreatedAt(dv, p).toISODate());
->
-> for (const { key, rows } of published.sort(g => g.key, "desc")) {
->     dv.header(4, `❥ ${daysAgo(dv.date(key))}`);
->     dv.list(rows.map(p => dv.fileLink(p.file.path, false, Utils.getPageTitle(p))));
-> }
-> ```
+> ![[Bases/Brainfoodie.base]]
 
 > [!example]- Vault
 >
@@ -194,10 +159,20 @@ dv.table(
 >         .map(file => dv.fileLink(file.path));
 > }
 >
-> function findOrphanedNotes(linkedPaths) {
+> function findNoIncomingLinks(linkedPaths) {
 >     return app.vault.getMarkdownFiles()
 >         .filter(file => file.path.startsWith("Evergreen-Notes/Permanent-Notes/"))
 >         .filter(file => !linkedPaths.has(file.path))
+>         .map(file => dv.fileLink(file.path));
+> }
+>
+> function findNoOutgoingLinks() {
+>     return app.vault.getMarkdownFiles()
+>         .filter(file => file.path.startsWith("Evergreen-Notes/Permanent-Notes/"))
+>         .filter(file => {
+>             const cache = app.metadataCache.getFileCache(file);
+>             return !((cache?.links?.length ?? 0) + (cache?.frontmatterLinks?.length ?? 0));
+>         })
 >         .map(file => dv.fileLink(file.path));
 > }
 >
@@ -294,8 +269,11 @@ dv.table(
 > dv.header(4, "❥ Orphaned Images");
 > dv.list(findOrphanedImages(linkedPaths));
 >
-> dv.header(4, "❥ Orphaned Notes");
-> dv.list(findOrphanedNotes(linkedPaths));
+> dv.header(4, "❥ No Incoming Links");
+> dv.list(findNoIncomingLinks(linkedPaths));
+>
+> dv.header(4, "❥ No Outgoing Links");
+> dv.list(findNoOutgoingLinks());
 >
 > ```
 
@@ -332,23 +310,6 @@ dv.table(
 >
 > dv.header(4, "❥ Most Structured");
 > dv.list(top3((a, b) => b._headings - a._headings).map(p => `${p.file.link} (${p._headings} headings)`));
-> ```
-
-> [!example]- Retrospection
->
-> ```dataviewjs
-> const { Utils } = await cJS();
->
-> const today = dv.date("today");
->
-> const pages = await Utils.getJournalsURLs(dv,
->   p => p.date &&
->   p.date.day === today.day &&
->   p.date.month === today.month &&
->   p.date.year !== today.year
-> );
->
-> dv.list(pages.map(({ page }) => `${page.file.link}`));
 > ```
 
 > [!example]- Health
