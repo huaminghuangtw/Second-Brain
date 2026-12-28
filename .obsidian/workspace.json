@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "9f68b679af1b54ab",
+        "id": "898122924f0b319a",
         "type": "tabs",
         "children": [
           {
-            "id": "3efb0ea00eff23bf",
+            "id": "e7a6c75af63081e5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homepage.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Homepage"
+              "title": "2026_12_28"
             }
           }
         ]
@@ -58,10 +58,10 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"陳洪龍\"",
+                "query": "溢價",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": true,
+                "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabeticalReverse"
               },
@@ -69,7 +69,8 @@
               "title": "Search"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -85,12 +86,24 @@
         "type": "tabs",
         "children": [
           {
+            "id": "ec62d56121f7e829",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Homepage.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          },
+          {
             "id": "d30d19c81f9baf51",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
+                "file": "Homepage.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -109,7 +122,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
+                "file": "Homepage.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -160,21 +173,8 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "ec62d56121f7e829",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "Homepage.md"
-              },
-              "icon": "lucide-info",
-              "title": "File properties"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
@@ -192,39 +192,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "3efb0ea00eff23bf",
+  "active": "e7a6c75af63081e5",
   "lastOpenFiles": [
-    "Bases/Brainfoodie.base",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
     "Homepage.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_26.md",
+    "Daily-Bullet-Journal/journals/2025/02-February/2025_02_09.md",
+    "Drafts/_adaptx-phone-school.md",
+    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_15.md",
+    "Drafts/Untitled.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_28.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_28.md",
+    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_29.md",
+    "Slash/mantras.md",
+    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_28.md",
+    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_28.md",
+    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_28.md",
+    "Daily-Bullet-Journal/journals/2019/12-December/2019_12_28.md",
+    "Evergreen-Notes/Permanent-Notes/antilibrary.md",
+    "temp.md",
+    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
+    "Slash/about.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_07.md",
+    "Brainfoodie/posts/the-game-changers.md",
+    "Brainfoodie/posts/your-achievements-depend-on-how-much-you-love-the-world.md",
+    "Bases/Brainfoodie.base",
     "Bases/Journals.base",
     "Bases/Writing.base",
-    "Drafts/Untitled.md",
     "Bases/Context.base",
-    "Daily-Bullet-Journal/journals/2022/08-August/2022_08_30.md",
-    "Daily-Bullet-Journal/journals/2015/03-March/2015_03_02.md",
-    "Drafts/_adaptx-phone-school.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
     "Bases/Evergreen-Notes.base",
     "Bases",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_26.md",
-    "Evergreen-Notes/Permanent-Notes/a-friend-to-all-is-a-friend-to-none.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
-    "Slash/about.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_13.md",
-    "Daily-Bullet-Journal/journals/2025/01-January/2025_01_06.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_27.md",
-    "Brainfoodie/posts/collection-dalai-lama.md",
-    "Microblog/posts/2025-12-27.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_27.md",
-    "Microblog/posts/2024-12-27.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_27.md",
-    "Evergreen-Notes/Permanent-Notes/kindness.md",
-    "Evergreen-Notes/Fleeting-Notes.md",
-    "Evergreen-Notes/Permanent-Notes/why-we-exist.md",
-    "iCloud/Travelling Ideas.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_18.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_26.md",
     "Daily-Bullet-Journal/journals/2024/12-December/_attachments/e05c2a26228a13bb06463f8d10ad622b.png",
     "Daily-Bullet-Journal/journals/2024/12-December/_attachments/176855ae1ffe9a057b83c4dde8a881fd.png",
     "iCloud/_attachments/394a46eb514b7eff2e0fca0a89627b84.png",
