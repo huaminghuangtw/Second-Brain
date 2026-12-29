@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "898122924f0b319a",
+        "id": "e707936ff6ad23bc",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a6c75af63081e5",
+            "id": "6bc41470fec4ca13",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026_12_28"
+              "title": "2026_12_29"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "溢價",
+                "query": "\"category: Book\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -91,7 +91,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Homepage.md"
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -192,34 +192,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "e7a6c75af63081e5",
+  "active": "6bc41470fec4ca13",
   "lastOpenFiles": [
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_25.md",
     "Homepage.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_26.md",
-    "Daily-Bullet-Journal/journals/2025/02-February/2025_02_09.md",
-    "Drafts/_adaptx-phone-school.md",
-    "Daily-Bullet-Journal/journals/2026/05-May/2026_05_15.md",
-    "Drafts/Untitled.md",
-    "Evergreen-Notes/Fleeting-Notes.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_28.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_28.md",
-    "Daily-Bullet-Journal/journals/2022/12-December/2022_12_29.md",
-    "Slash/mantras.md",
-    "Daily-Bullet-Journal/journals/2025/12-December/2025_12_28.md",
-    "Daily-Bullet-Journal/journals/2023/12-December/2023_12_28.md",
-    "Daily-Bullet-Journal/journals/2021/12-December/2021_12_28.md",
-    "Daily-Bullet-Journal/journals/2019/12-December/2019_12_28.md",
-    "Evergreen-Notes/Permanent-Notes/antilibrary.md",
-    "temp.md",
-    "Evergreen-Notes/Permanent-Notes/you-are-the-average-of-the-five-people-you-associate-with-most.md",
-    "Slash/about.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_19.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_07.md",
+    "Brainfoodie/posts/why-you-will-marry-the-wrong-person.md",
+    "Brainfoodie/posts/writing-is-the-best-self-investment.md",
+    "Brainfoodie/posts/zero-and-infinity.md",
+    "Brainfoodie/posts/gift-exchange.md",
+    "Brainfoodie/posts/the-superhuman-world-of-wim-hof-the-iceman.md",
     "Brainfoodie/posts/the-game-changers.md",
-    "Brainfoodie/posts/your-achievements-depend-on-how-much-you-love-the-world.md",
+    "Brainfoodie/posts/pale-blue-dot.md",
+    "Brainfoodie/posts/the-man-in-the-arena.md",
+    "Brainfoodie/posts/when-we-can-do-anything.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
+    "Evergreen-Notes/Permanent-Notes/your-relationship-with-yourself-sets-the-tone-for-every-other-relationships-you-have.md",
+    "Evergreen-Notes/Permanent-Notes/love.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
+    "Drafts/_taitung-trip.md",
+    "Brainfoodie/posts/collection-khenpo-sangpo-rinpoche.md",
+    "Evergreen-Notes/Permanent-Notes/peace-from-mind.md",
+    "Evergreen-Notes/Permanent-Notes/long-term-thinking.md",
+    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_01.md",
+    "Brainfoodie/posts/never-enough.md",
+    "Daily-Bullet-Journal/journals/2025/09-September/2025_09_02.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
+    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_29.md",
+    "Slash/mantras.md",
+    "Evergreen-Notes/Permanent-Notes/intentional-living.md",
+    "Evergreen-Notes/Permanent-Notes/die-empty.md",
     "Bases/Brainfoodie.base",
     "Bases/Journals.base",
     "Bases/Writing.base",
