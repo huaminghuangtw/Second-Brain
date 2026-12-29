@@ -35,22 +35,18 @@ function toTitleCase(text) {
         "without",
     ]);
 
-    return text
-        .toString()
-        .replace(/'/g, "’")
-        .toLowerCase()
-        .replace(/\b[\w’]+/g, (word, offset, fullString) => {
-            const words = fullString.match(/\b[\w’]+/g);
-            const isFirstWord = offset === 0;
-            const isLastWord = words && word === words[words.length - 1];
-            if (isFirstWord) {
-                return word.charAt(0).toUpperCase() + word.slice(1);
-            }
-            if (isLastWord || !lowercaseWords.has(word.toLowerCase())) {
-                return word.charAt(0).toUpperCase() + word.slice(1);
-            }
-            return word;
-        });
+    const wordPattern = /\b[\w’]+(?:-[\w’]+)*/g;
+    const capitalize = (word) => word.charAt(0).toUpperCase() + word.slice(1);
+
+    const lower = text.toString().replace(/'/g, "’").toLowerCase();
+    const words = lower.match(wordPattern);
+    const lastWord = words?.at(-1);
+
+    return lower.replace(wordPattern, (word, offset) => {
+        const staysLowercase =
+            offset > 0 && word !== lastWord && lowercaseWords.has(word);
+        return staysLowercase ? word : word.split("-").map(capitalize).join("-");
+    });
 }
 
 module.exports = toTitleCase;
