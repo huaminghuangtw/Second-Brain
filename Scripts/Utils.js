@@ -18,13 +18,13 @@ class Utils {
         dv.paragraph(`<div align="right"><a href="${uri}"><sub>Edit</sub></a></div>`);
     }
 
-    async buildObsidianOpenFileURI(filePath, lineNumber = null) {
+    buildObsidianOpenFileURI(filePath, lineNumber = null) {
         return (
             `obsidian://adv-uri?` +
             `filepath=${encodeURIComponent(filePath)}&` +
             `viewmode=source&` +
-            `openmode=true&` +
-            `line=${lineNumber}`
+            `openmode=true` +
+            (lineNumber == null ? "" : `&line=${lineNumber}&column=9999`)
         );
     }
 }
