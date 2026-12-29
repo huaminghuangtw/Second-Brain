@@ -15,22 +15,36 @@ const categories = [
     "TED Talk",
     "YouTube Video",
     "Movie",
-    "Documentary",
-    "People"
+    "Documentary"
 ];
 const noAuthorCategories = ["Parable", "Magazine"];
-const category = title.startsWith("Collection")
+const collectionAuthor = title.match(/^Collection:\s*(.+)$/)?.[1] ?? "";
+const category = collectionAuthor
     ? "People"
     : await tp.system.suggester(categories, categories, false, "🤖 Which one? ");
 if (!category) return;
-const collectionAuthor = title.match(/^Collection:\s*(.+)$/)?.[1] ?? "";
 let authorsOutput = "";
 if (!noAuthorCategories.includes(category)) {
     const authorsInput = (await tp.system.prompt("👤 Author(s)? (comma-separated)", collectionAuthor)) || "";
     const authorsList = authorsInput.split(",").map(a => a.trim()).filter(a => a);
     authorsOutput = authorsList.length > 1 ? `[${authorsList.join(", ")}]` : (authorsList[0] ?? "");
 }
-const cover = (await tp.system.prompt("🖼️ Cover URL (optional)"))?.trim() ?? "";
+const youtubeCover = "https://i.ytimg.com/vi/{id}/maxresdefault.jpg";
+const tmdbCover = "https://image.tmdb.org/t/p/w500/{id}.jpg";
+const coverPatterns = {
+    Book: "https://books.google.com/books/publisher/content/images/frontcover/{id}?fife=w800-h1200",
+    Speech: youtubeCover,
+    Podcast: youtubeCover,
+    "TED Talk": youtubeCover,
+    "YouTube Video": youtubeCover,
+    Movie: tmdbCover,
+    Documentary: tmdbCover,
+};
+const coverPattern = coverPatterns[category];
+const coverId = coverPattern
+    ? (await tp.system.prompt(`🖼️ Cover id? ${coverPattern}`))?.trim() ?? ""
+    : "";
+const cover = coverId ? coverPattern.replace("{id}", coverId) : "";
 -%>
 ---
 created: <% created %>
