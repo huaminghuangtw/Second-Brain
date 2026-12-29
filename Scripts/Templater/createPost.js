@@ -71,7 +71,7 @@ async function createPost(tp) {
     if (file) {
         const lineCount = (await app.vault.read(file)).split("\n").length;
         window.open(
-            await window.customJS.Utils.buildObsidianOpenFileURI(file.path, lineCount)
+            window.customJS.Utils.buildObsidianOpenFileURI(file.path, lineCount)
         );
 
         if (!dateFormat) return;
