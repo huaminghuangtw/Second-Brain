@@ -136,7 +136,7 @@ dv.table(
 > [!example]- Journals
 >
 > ![[Bases/Journals.base]]
-
+	
 > [!example]- Brainfoodie
 >
 > ![[Bases/Brainfoodie.base]]
