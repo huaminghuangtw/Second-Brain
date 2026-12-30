@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "e707936ff6ad23bc",
+        "id": "7063a3e84f4a39fb",
         "type": "tabs",
         "children": [
           {
-            "id": "6bc41470fec4ca13",
+            "id": "b0f142459c58fcfb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026_12_29"
+              "title": "2026_12_30"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"category: Book\"",
+                "query": "i movie",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -91,7 +91,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md"
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -103,7 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Homepage.md",
+                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,34 +192,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "6bc41470fec4ca13",
+  "active": "b0f142459c58fcfb",
   "lastOpenFiles": [
     "Homepage.md",
-    "Brainfoodie/posts/why-you-will-marry-the-wrong-person.md",
-    "Brainfoodie/posts/writing-is-the-best-self-investment.md",
-    "Brainfoodie/posts/zero-and-infinity.md",
-    "Brainfoodie/posts/gift-exchange.md",
-    "Brainfoodie/posts/the-superhuman-world-of-wim-hof-the-iceman.md",
-    "Brainfoodie/posts/the-game-changers.md",
-    "Brainfoodie/posts/pale-blue-dot.md",
+    "Life-Notes/Running/taiwan-marathon.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_11.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/2026_12_30_20_06_20.png",
+    "Slash/beliefs.md",
+    "Evergreen-Notes/Permanent-Notes/focus-is-about-saying-no.md",
+    "Daily-Bullet-Journal/journals/2026/08-August/2026_08_12.md",
+    "Brainfoodie/posts/be-curious-not-judgmental.md",
+    "Brainfoodie/posts/at-dawn.md",
+    "Brainfoodie/posts/we-dont-get-a-lot-of-things-to-really-care-about.md",
     "Brainfoodie/posts/the-man-in-the-arena.md",
-    "Brainfoodie/posts/when-we-can-do-anything.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
-    "Evergreen-Notes/Permanent-Notes/your-relationship-with-yourself-sets-the-tone-for-every-other-relationships-you-have.md",
-    "Evergreen-Notes/Permanent-Notes/love.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
-    "Drafts/_taitung-trip.md",
-    "Brainfoodie/posts/collection-khenpo-sangpo-rinpoche.md",
-    "Evergreen-Notes/Permanent-Notes/peace-from-mind.md",
-    "Evergreen-Notes/Permanent-Notes/long-term-thinking.md",
-    "Daily-Bullet-Journal/journals/2025/11-November/2025_11_01.md",
-    "Brainfoodie/posts/never-enough.md",
-    "Daily-Bullet-Journal/journals/2025/09-September/2025_09_02.md",
+    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_18.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
+    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_04.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
-    "Daily-Bullet-Journal/journals/2024/12-December/2024_12_29.md",
-    "Slash/mantras.md",
-    "Evergreen-Notes/Permanent-Notes/intentional-living.md",
-    "Evergreen-Notes/Permanent-Notes/die-empty.md",
+    "Brainfoodie/posts/business-weekly-2001.md",
+    "Brainfoodie/posts/the-donkey-and-the-tiger.md",
+    "Brainfoodie/posts/cs-lewiss-advice-to-a-young-writer.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
+    "Brainfoodie/posts/what-i-talk-about-when-i-talk-about-running.md",
+    "Brainfoodie/posts/walking.md",
+    "Brainfoodie/posts/when-we-can-do-anything.md",
+    "Evergreen-Notes/Permanent-Notes/optimism.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
+    "Brainfoodie/posts/commencement-address-at-kenyon-college.md",
+    "Brainfoodie/posts/heres-to-the-crazy-ones-think-different.md",
+    "Scripts/__pycache__/upload-to-r2.cpython-312.pyc",
+    "Scripts/__pycache__",
     "Bases/Brainfoodie.base",
     "Bases/Journals.base",
     "Bases/Writing.base",
@@ -235,10 +238,7 @@
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/0d0b90dc70032f882370399c734388c0.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/6dda232792ed77392cc0d9e8f4669ada.png",
     "Daily-Bullet-Journal/journals/2026/12-December/_attachments/4c2966e57b26d5ac6ca669f93948d756.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/fbc044800a36226427e037ddfe343b4d.png",
     "Evergreen-Notes/Permanent-Notes/_attachments",
-    "Daily-Bullet-Journal/journals/2017/12-December",
-    "Blog/posts/_attachments",
-    "Daily-Bullet-Journal/journals/2019/12-December"
+    "Daily-Bullet-Journal/journals/2017/12-December"
   ]
 }
