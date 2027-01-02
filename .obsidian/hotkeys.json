@@ -1065,5 +1065,14 @@
       "key": "F"
     }
   ],
-  "switcher:search-file-menu": []
+  "switcher:search-file-menu": [],
+  "obsidian-shellcommands:shell-command-c1l4trub9x": [
+    {
+      "modifiers": [
+        "Ctrl",
+        "Mod"
+      ],
+      "key": "R"
+    }
+  ]
 }

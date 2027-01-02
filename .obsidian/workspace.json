@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "7063a3e84f4a39fb",
+        "id": "6c0d7b874bc98a6c",
         "type": "tabs",
         "children": [
           {
-            "id": "b0f142459c58fcfb",
+            "id": "2b826c7386476bbb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026_12_30"
+              "title": "Homepage"
             }
           }
         ]
@@ -53,17 +53,17 @@
             }
           },
           {
-            "id": "c70b0c6f30c844db",
+            "id": "dcc625c77879d282",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "i movie",
+                "query": "投機",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabeticalReverse"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -91,7 +91,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md"
+                "file": "Homepage.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -103,7 +103,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
+                "file": "Life-Notes/Running/taiwan-marathon.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,53 +192,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "b0f142459c58fcfb",
+  "active": "2b826c7386476bbb",
   "lastOpenFiles": [
+    "Blog/posts/20270101.md",
+    "Blog/posts/20260517.md",
+    "Daily-Bullet-Journal/journals/2027/01-January/2027_01_02.md",
     "Homepage.md",
-    "Life-Notes/Running/taiwan-marathon.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_11.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/2026_12_30_20_06_20.png",
-    "Slash/beliefs.md",
-    "Evergreen-Notes/Permanent-Notes/focus-is-about-saying-no.md",
-    "Daily-Bullet-Journal/journals/2026/08-August/2026_08_12.md",
-    "Brainfoodie/posts/be-curious-not-judgmental.md",
-    "Brainfoodie/posts/at-dawn.md",
-    "Brainfoodie/posts/we-dont-get-a-lot-of-things-to-really-care-about.md",
-    "Brainfoodie/posts/the-man-in-the-arena.md",
-    "Daily-Bullet-Journal/journals/2026/10-October/2026_10_18.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_06.md",
-    "Daily-Bullet-Journal/journals/2026/11-November/2026_11_04.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_20.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_27.md",
-    "Brainfoodie/posts/business-weekly-2001.md",
-    "Brainfoodie/posts/the-donkey-and-the-tiger.md",
-    "Brainfoodie/posts/cs-lewiss-advice-to-a-young-writer.md",
-    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_29.md",
-    "Brainfoodie/posts/what-i-talk-about-when-i-talk-about-running.md",
-    "Brainfoodie/posts/walking.md",
-    "Brainfoodie/posts/when-we-can-do-anything.md",
-    "Evergreen-Notes/Permanent-Notes/optimism.md",
+    "Daily-Bullet-Journal/journals/2027/01-January/_attachments/Pasted image 20270102164704.png",
+    "Life-Notes/Finance/投資理財正確心態.md",
+    "Evergreen-Notes/Fleeting-Notes.md",
+    "Slash/dont.md",
+    "Blog/posts/20261021.md",
+    "Blog/posts/20261012.md",
+    "Daily-Bullet-Journal/journals/2027/01-January/2027_01_01.md",
+    "Evergreen-Notes/Permanent-Notes/judgment-is-the-most-important-skill-in-an-age-of-infinite-leverage.md",
+    "Daily-Bullet-Journal/journals/2025/01-January/2025_01_17.md",
+    "Evergreen-Notes/Permanent-Notes/how-to-use-ai-effectively.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_30.md",
+    "Evergreen-Notes/Permanent-Notes/simple-is-beautiful.md",
+    "Slash/sites.md",
+    "Brainfoodie/posts/less-is-more-more-or-less.md",
+    "Evergreen-Notes/Permanent-Notes/form-follows-function.md",
+    "Daily-Bullet-Journal/journals/2026/09-September/2026_09_17.md",
+    "Daily-Bullet-Journal/journals/2026/12-December/2026_12_31.md",
+    "Blog/posts/_attachments/Pasted image 20270102081952.png",
+    "Blog/posts/_attachments/Pasted image 20270102072555.png",
+    "Blog/posts/_attachments/Pasted image 20270102081859.png",
+    "Blog/posts/_attachments/Pasted image 20270102081544.png",
+    "Blog/posts/_attachments/Pasted image 20270102080750.png",
+    "Blog/posts/_attachments/Pasted image 20270102080516.png",
+    "Blog/posts/_attachments/IMG_7224.heic",
+    "Blog/posts/_attachments",
+    "Microblog/posts/2027-01-02.md",
+    "Daily-Bullet-Journal/journals/2023/01-January/2023_01_28.md",
+    "Daily-Bullet-Journal/journals/2023/01-January/2023_01_27.md",
     "Daily-Bullet-Journal/journals/2026/12-December/2026_12_28.md",
-    "Brainfoodie/posts/commencement-address-at-kenyon-college.md",
-    "Brainfoodie/posts/heres-to-the-crazy-ones-think-different.md",
+    "Daily-Bullet-Journal/journals/2027/01-January/_attachments/2f1c8944f4b1fc0296500afc42bfdb73.png",
+    "Daily-Bullet-Journal/journals/2027/01-January/_attachments",
+    "Daily-Bullet-Journal/journals/2021/01-January",
+    "Daily-Bullet-Journal/journals/2027/01-January",
+    "Daily-Bullet-Journal/journals/2027",
+    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/aa02db238e300aa3cbb0eb953281bb35.png",
     "Scripts/__pycache__/upload-to-r2.cpython-312.pyc",
     "Scripts/__pycache__",
     "Bases/Brainfoodie.base",
     "Bases/Journals.base",
-    "Bases/Writing.base",
-    "Bases/Context.base",
-    "Bases/Evergreen-Notes.base",
-    "Bases",
-    "Daily-Bullet-Journal/journals/2024/12-December/_attachments/e05c2a26228a13bb06463f8d10ad622b.png",
-    "Daily-Bullet-Journal/journals/2024/12-December/_attachments/176855ae1ffe9a057b83c4dde8a881fd.png",
-    "iCloud/_attachments/394a46eb514b7eff2e0fca0a89627b84.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/a14bc0b2b15d2264386af1361561635b.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/232a9169b235805dc204b8925deb21bb.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/1ab3a6fab31dfec0d13397a5bbc69441.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/0d0b90dc70032f882370399c734388c0.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/6dda232792ed77392cc0d9e8f4669ada.png",
-    "Daily-Bullet-Journal/journals/2026/12-December/_attachments/4c2966e57b26d5ac6ca669f93948d756.png",
-    "Evergreen-Notes/Permanent-Notes/_attachments",
-    "Daily-Bullet-Journal/journals/2017/12-December"
+    "Daily-Bullet-Journal/journals/2024/12-December/_attachments/e05c2a26228a13bb06463f8d10ad622b.png"
   ]
 }
